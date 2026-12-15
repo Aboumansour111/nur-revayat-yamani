@@ -1,0 +1,72 @@
+name: web-pages
+
+# نسخه‌ی وب آفلاین (PWA) برای آیفون: quran.db ساخته، به JSON تبدیل و روی GitHub Pages منتشر می‌شود.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "web/**"
+      - "tools/**"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Cache downloaded sources
+        uses: actions/cache@v4
+        with:
+          path: tools/.cache
+          key: tafsir-src-v1-${{ hashFiles('tools/build_db.py') }}
+          restore-keys: tafsir-src-v1-
+      - name: Build quran.db
+        run: |
+          python3 tools/build_db.py quran.db
+          python3 tools/add_yamani.py quran.db
+      - name: Assemble site
+        run: |
+          mkdir -p site/fonts
+          cp -r web/* site/
+          cp app/src/main/res/font/amiri_quran.ttf app/src/main/res/font/noto_naskh_arabic_regular.ttf \
+             app/src/main/res/font/vazirmatn_regular.ttf app/src/main/res/font/vazirmatn_bold.ttf site/fonts/
+          cp -r app/src/main/assets/licenses site/licenses
+          python3 tools/web/export_web.py quran.db site/data
+          du -sh site
+      - name: Smoke test + screenshots
+        run: |
+          pip install -q playwright
+          python3 -m playwright install --with-deps chromium
+          (cd site && python3 -m http.server 8765 &) ; sleep 2
+          python3 tools/web/smoke.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: web-screenshots
+          path: shots/
+          retention-days: 14
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4

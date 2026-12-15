@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1D3C8A">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="نور روایت یمانی">
+<title>نور روایت یمانی</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="bar">
+  <button id="back" class="iconbtn" aria-label="بازگشت" hidden>→</button>
+  <div id="title"><div id="t1">نور روایت یمانی</div><div id="t2"></div></div>
+  <button id="trBtn" class="iconbtn" aria-label="ترجمه" hidden>ت</button>
+  <button id="menuBtn" class="iconbtn" aria-label="تنظیمات">⚙</button>
+</header>
+<div class="band"></div>
+<main id="view"></main>
+<div id="sheetBg" hidden></div>
+<section id="sheet" hidden><div class="grab"></div><div id="sheetHead"></div><div id="chips"></div><div id="sheetBody"></div></section>
+<div id="toast" hidden></div>
+<audio id="audio" preload="none"></audio>
+<script src="app.js"></script>
+</body>
+</html>
