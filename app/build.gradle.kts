@@ -9,7 +9,7 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "ir.tafsirrivai.app"
+        applicationId = "ir.tafsirrivai.yamani"
         minSdk = 24
         targetSdk = 35
         versionCode = 7

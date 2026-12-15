@@ -39,6 +39,7 @@ jobs:
           python3 tools/test_extract_virtues.py
           python3 tools/test_extract_burhan_fa.py
           python3 tools/test_build_db.py app/src/main/assets/quran.db
+          python3 tools/add_yamani.py app/src/main/assets/quran.db
 
       - uses: actions/setup-java@v4
         with:

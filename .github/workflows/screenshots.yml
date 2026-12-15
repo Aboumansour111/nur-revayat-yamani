@@ -26,7 +26,7 @@ jobs:
           restore-keys: tafsir-src-v1-
 
       - name: Build quran.db (FTS4)
-        run: python3 tools/build_db.py app/src/main/assets/quran.db --fts 4
+        run: python3 tools/build_db.py app/src/main/assets/quran.db --fts 4 && python3 tools/add_yamani.py app/src/main/assets/quran.db
 
       - uses: actions/setup-java@v4
         with:

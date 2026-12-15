@@ -173,7 +173,7 @@ fun NarrationSheet(
             if (current == null) {
                 item(key = "empty") {
                     Text(
-                        "برای این آیه در البرهان و تفسیر قمی روایتی ثبت نشده است.",
+                        "برای این آیه در این منبع چیزی ثبت نشده است.",
                         style = MaterialTheme.typography.bodyMedium,
                         color = c.inkSoft,
                         modifier = Modifier.padding(vertical = 28.dp),

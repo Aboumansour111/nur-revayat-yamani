@@ -113,6 +113,20 @@ fun SourcesScreen(bottomPadding: Dp) {
                 )
             }
         }
+        item(key = "yamani") {
+            val y = counts["تفسیر سید احمدالحسن ع"]
+            SourceCard(
+                label = "تفسیر سید احمدالحسن ع",
+                title = "الجواب المنير عبر الأثير (۷ جلد) · المتشابهات (۴ جلد)",
+                body = buildString {
+                    append("پرسش و پاسخ‌هایی از این کتاب‌ها که آیه یا آیاتی در متن پرسش آمده است")
+                    if (y != null) append(" (").append(y.toFaGrouped()).append(" بخش)")
+                    append("؛ متن کامل پرسش و پاسخ، عربی و ترجمه‌ی فارسیِ رسمی، بی‌تغییر. جای هر بخش با تطبیق خودکار متن آیه با قرآن پیدا شده است. ")
+                    append("در برگه‌ی هر آیه پیش از روایات می‌آید. منبع: کتابخانه‌ی هوشمند دعوت یمانی، انتشارات انصار امام مهدی ع.")
+                },
+                url = "https://books.ahmadalhassan.com/readbooks",
+            )
+        }
         item(key = "tafsir") {
             val b = counts["البرهان"]
             val q = counts["تفسیر قمی"]
@@ -138,6 +152,7 @@ fun SourcesScreen(bottomPadding: Dp) {
             )
         }
         data?.translations.orEmpty().forEachIndexed { i, tr ->
+            if (tr.tafsirNameFa.contains("احمدالحسن")) return@forEachIndexed // کارت جدا در بالا
             if (tr.viaFa.contains("ماشینی")) {
                 item(key = "tr-$i") {
                     SourceCard(

@@ -51,7 +51,7 @@ jobs:
         run: python3 tools/build_db.py app/src/main/assets/quran.db --fts 4 --stats-json build-stats.json
 
       - name: Check quran.db
-        run: python3 tools/test_build_db.py app/src/main/assets/quran.db
+        run: python3 tools/test_build_db.py app/src/main/assets/quran.db && python3 tools/add_yamani.py app/src/main/assets/quran.db
 
       - uses: actions/setup-java@v4
         with:
