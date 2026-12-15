@@ -1,5 +1,5 @@
 // پوسته‌ی برنامه هنگام نصب ذخیره می‌شود؛ داده‌ی سوره‌ها با دکمه‌ی «ذخیره برای آفلاین» در nry-data-v1.
-const SHELL = 'nry-shell-v2';
+const SHELL = 'nry-shell-v3';
 const FILES = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'data/index.json',
   'fonts/amiri_quran.ttf', 'fonts/noto_naskh_arabic_regular.ttf', 'fonts/vazirmatn_regular.ttf', 'fonts/vazirmatn_bold.ttf'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(SHELL).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });

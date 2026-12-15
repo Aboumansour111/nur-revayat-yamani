@@ -124,8 +124,14 @@ function openVirtues(d) {
   });
   $('#sheetBody').innerHTML = h; showSheet();
 }
-function showSheet() { $('#sheet').hidden = false; $('#sheetBg').hidden = false; $('#sheetBody').scrollTop = 0; }
-function closeSheet() { $('#sheet').hidden = true; $('#sheetBg').hidden = true; document.querySelectorAll('.ayah.sel').forEach(e => e.classList.remove('sel')); }
+// برگه با یک گام در تاریخچه باز می‌شود تا دکمه/حرکت «برگشت» گوشی اول برگه را ببندد
+let sheetOpen = false;
+function showSheet() {
+  $('#sheet').hidden = false; $('#sheetBg').hidden = false; $('#sheetBody').scrollTop = 0;
+  if (!sheetOpen) { sheetOpen = true; history.pushState({ sheet: 1 }, '', location.href); }
+}
+function hideSheet() { sheetOpen = false; $('#sheet').hidden = true; $('#sheetBg').hidden = true; document.querySelectorAll('.ayah.sel').forEach(e => e.classList.remove('sel')); }
+function closeSheet() { if (sheetOpen && history.state && history.state.sheet) history.back(); else hideSheet(); }
 async function copy(t) { try { await navigator.clipboard.writeText(t); toast('رونوشت شد'); } catch { toast('رونوشت ممکن نشد'); } }
 
 // ───────── صوت (نیاز به اینترنت) ─────────
@@ -143,7 +149,7 @@ function stopAudio() { playing = 0; const au = $('#audio'); au.pause(); document
 
 // ───────── تنظیمات و درباره ─────────
 function settings() {
-  closeSheet();
+  if (!sheetOpen) hideSheet();
   $('#sheetHead').innerHTML = '<span>تنظیمات</span>'; $('#chips').innerHTML = '';
   const fs = store.get('fs', 1), rec = store.get('rec', RECITERS[0][0]);
   $('#sheetBody').innerHTML = `
@@ -185,7 +191,14 @@ $('#back').onclick = () => history.length > 1 && location.hash ? history.back() 
 $('#trBtn').onclick = () => { showTr = !showTr; store.set('tr', showTr); if (cur) openSurah(cur.id, store.get('last', {}).a || 0); };
 $('#menuBtn').onclick = settings;
 $('#sheetBg').onclick = closeSheet;
-window.onpopstate = () => { const id = +location.hash.slice(1); id ? openSurah(id) : home(); };
+window.onpopstate = () => { if (sheetOpen) { hideSheet(); return; } const id = +location.hash.slice(1); id ? openSurah(id) : home(); };
+$('#sheetX').onclick = closeSheet;
+// کشیدن برگه به پایین برای بستن
+(() => { let y0 = null; const top = $('#sheetTop'), sh = $('#sheet');
+  top.addEventListener('touchstart', e => { y0 = e.touches[0].clientY; sh.style.transition = 'none'; }, { passive: true });
+  top.addEventListener('touchmove', e => { if (y0 == null) return; const dy = Math.max(0, e.touches[0].clientY - y0); sh.style.transform = `translateY(${dy}px)`; }, { passive: true });
+  top.addEventListener('touchend', e => { if (y0 == null) return; const dy = e.changedTouches[0].clientY - y0; y0 = null; sh.style.transition = ''; sh.style.transform = ''; if (dy > 80) closeSheet(); });
+})();
 (async () => {
   applyFs();
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
