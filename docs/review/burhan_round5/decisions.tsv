@@ -1,0 +1,113 @@
+narration_id	surah	num_local	fa_vol	fa_run	fa_item	decision	reason
+1908	4	None	V3	0	11	accept	strict check passed; start, end and chain read by hand: same narration, nothing from a neighbour
+1981	4	None	V3	9	1	accept	strict check passed; start, end and chain read by hand: same narration, nothing from a neighbour
+2082	4	None	V3	19	11	accept	strict check passed; start, end and chain read by hand: same narration, nothing from a neighbour
+2400	4	None	V3	62	6	accept	strict check passed; start, end and chain read by hand: same narration, nothing from a neighbour
+2410	4	None	V3	62	16	accept	strict check passed; start, end and chain read by hand: same narration, nothing from a neighbour
+2417	4	23	V3	62	23	accept	strict check passed; start, end and chain read by hand: same narration, nothing from a neighbour
+5166	12	4	V5	1	4	accept	strict check passed; start, end and chain read by hand: same narration, nothing from a neighbour
+5173	12	11	V5	1	11	accept	strict check passed; start, end and chain read by hand: same narration, nothing from a neighbour
+5258	12	4	V5	4	4	accept	strict check passed; start, end and chain read by hand: same narration, nothing from a neighbour
+5260	12	6	V5	4	6	accept	strict check passed; start, end and chain read by hand: same narration, nothing from a neighbour
+5264	12	10	V5	4	10	accept	strict check passed; start, end and chain read by hand: same narration, nothing from a neighbour
+5266	12	12	V5	4	12	accept	strict check passed; start, end and chain read by hand: same narration, nothing from a neighbour
+5271	12	17	V5	4	17	accept	strict check passed; start, end and chain read by hand: same narration, nothing from a neighbour
+5282	12	28	V5	4	28	accept	strict check passed; start, end and chain read by hand: same narration, nothing from a neighbour
+6668	18	21	V6	15	21	accept	strict check passed; start, end and chain read by hand: same narration, nothing from a neighbour
+8122	28	1	V7	12	1	accept	strict check passed; start, end and chain read by hand: same narration, nothing from a neighbour
+8512	33	3	V7	2	3	accept	strict check passed; start, end and chain read by hand: same narration, nothing from a neighbour
+8577	33	2	V7	10	4	reject	ترجمه بیش از عربی است: متن عربی منبع در «الرجس:» بریده شده و ادامه‌اش در ترجمه هست (نسبت 1.93)
+8644	33	5	V7	17	8	accept	strict check passed; start, end and chain read by hand: same narration, nothing from a neighbour
+8648	33	1	V7	18	2	accept	strict check passed; start, end and chain read by hand: same narration, nothing from a neighbour
+1902	4	None	V3	0	5	accept	strict fails only on weak signals (واژه‌ی مشترک بدنه با عربی کم (2)); hand: same narration, start and end agree
+1906	4	None	V3	0	9	accept	strict fails only on weak signals (سند با همسایه به همان اندازه جور است (1 در برابر 1)); hand: same narration, start and end agree
+1918	4	None	V3	1	7	accept	strict fails only on weak signals (سند با همسایه به همان اندازه جور است (2 در برابر 2)); hand: same narration, start and end agree
+1921	4	None	V3	1	10	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (1 مشترک)؛ واژه‌ی مشترک بدنه با عربی کم (0)); hand: same narration, start and end agree
+1939	4	None	V3	4	5	accept	strict fails only on weak signals (سند با همسایه به همان اندازه جور است (2 در برابر 2)); hand: same narration, start and end agree
+1990	4	None	V3	9	10	reject	strict: سند با همسایه به همان اندازه جور است (1 در برابر 1)؛ واژه‌ی مشترک بدنه با عربی کم (2) | hand: ترجمه پاسخ امام («حتی با دو درهم») را دارد که در عربی نیست
+1992	4	None	V3	9	12	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (1 مشترک)); hand: same narration, start and end agree
+1994	4	None	V3	9	14	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (1 مشترک)); hand: same narration, start and end agree
+1995	4	None	V3	9	15	accept	strict fails only on weak signals (واژه‌ی مشترک بدنه با عربی کم (2)); hand: same narration, start and end agree
+1996	4	None	V3	9	16	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (1 مشترک)؛ واژه‌ی مشترک بدنه با عربی کم (2)); hand: same narration, start and end agree
+2011	4	None	V3	11	4	accept	strict fails only on weak signals (سند با همسایه به همان اندازه جور است (6 در برابر 7)); hand: same narration, start and end agree
+2012	4	None	V3	11	5	accept	strict fails only on weak signals (واژه‌ی مشترک بدنه با عربی کم (1)); hand: same narration, start and end agree
+2016	4	None	V3	11	9	accept	strict fails only on weak signals (واژه‌ی مشترک بدنه با عربی کم (2)); hand: same narration, start and end agree
+2023	4	None	V3	11	16	accept	strict fails only on weak signals (واژه‌ی مشترک بدنه با عربی کم (1)); hand: same narration, start and end agree | عربی سرآیه‌ی چسبیده‌ی بعدی را هم دارد؛ ترجمه فقط خود روایت است
+2027	4	None	V3	13	2	accept	strict fails only on weak signals (واژه‌ی مشترک بدنه با عربی کم (1)); hand: same narration, start and end agree
+2080	4	None	V3	19	9	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (1 مشترک)؛ واژه‌ی مشترک بدنه با عربی کم (2)); hand: same narration, start and end agree
+2145	4	None	V3	32	1	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (1 مشترک)؛ واژه‌ی مشترک بدنه با عربی کم (0)); hand: same narration, start and end agree
+2149	4	None	V3	33	2	accept	strict fails only on weak signals (واژه‌ی مشترک بدنه با عربی کم (1)); hand: same narration, start and end agree
+2152	4	None	V3	33	5	accept	strict fails only on weak signals (سند با همسایه به همان اندازه جور است (1 در برابر 1)؛ واژه‌ی مشترک بدنه با عربی کم (0)); hand: same narration, start and end agree
+2164	4	None	V3	34	10	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (1 مشترک)؛ واژه‌ی مشترک بدنه با عربی کم (2)); hand: same narration, start and end agree
+2165	4	None	V3	34	11	accept	strict fails only on weak signals (واژه‌ی مشترک بدنه با عربی کم (2)); hand: same narration, start and end agree
+2166	4	None	V3	34	12	accept	strict fails only on weak signals (سند با همسایه به همان اندازه جور است (1 در برابر 1)؛ واژه‌ی مشترک بدنه با عربی کم (2)); hand: same narration, start and end agree
+2167	4	None	V3	34	13	accept	strict fails only on weak signals (سند با همسایه به همان اندازه جور است (1 در برابر 1)); hand: same narration, start and end agree
+2213	4	None	V3	39	21	accept	strict fails only on weak signals (واژه‌ی مشترک بدنه با عربی کم (2)); hand: same narration, start and end agree
+2266	4	None	V3	41	23	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (1 مشترک)); hand: same narration, start and end agree
+2409	4	None	V3	62	15	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (1 مشترک)); hand: same narration, start and end agree
+2412	4	None	V3	62	18	accept	strict fails only on weak signals (واژه‌ی مشترک بدنه با عربی کم (2)); hand: same narration, start and end agree
+2414	4	None	V3	62	20	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (1 مشترک)؛ واژه‌ی مشترک بدنه با عربی کم (0)); hand: same narration, start and end agree
+2416	4	None	V3	62	22	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (1 مشترک)); hand: same narration, start and end agree
+2418	4	None	V3	62	24	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (0 مشترک)؛ واژه‌ی مشترک بدنه با عربی کم (1)); hand: same narration, start and end agree
+2420	4	None	V3	62	26	accept	strict fails only on weak signals (واژه‌ی مشترک بدنه با عربی کم (2)); hand: same narration, start and end agree
+2421	4	None	V3	62	27	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (1 مشترک)); hand: same narration, start and end agree
+2423	4	None	V3	62	29	accept	strict fails only on weak signals (واژه‌ی مشترک بدنه با عربی کم (2)); hand: same narration, start and end agree
+2424	4	None	V3	62	30	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (1 مشترک)); hand: same narration, start and end agree
+2437	4	None	V3	63	6	accept	strict fails only on weak signals (واژه‌ی مشترک بدنه با عربی کم (1)); hand: same narration, start and end agree
+2487	4	None	V3	67	14	accept	strict fails only on weak signals (سند با همسایه به همان اندازه جور است (1 در برابر 1)); hand: same narration, start and end agree
+2489	4	None	V3	67	16	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (1 مشترک)); hand: same narration, start and end agree
+2531	4	None	V3	77	1	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (1 مشترک)؛ واژه‌ی مشترک بدنه با عربی کم (0)); hand: same narration, start and end agree | عربی سرآیه‌ی چسبیده‌ی بعدی را هم دارد؛ ترجمه فقط خود روایت است
+2536	4	None	V3	78	5	accept	strict fails only on weak signals (متن عربی بدنه ندارد (با «:» تمام می‌شود)؛ تطابق بدنه قابل سنجش نیست؛ نام‌های سند با سند عربی جور نیست (0 مشترک)); hand: same narration, start and end agree
+2541	4	None	V3	79	1	accept	strict fails only on weak signals (متن عربی بدنه ندارد (با «:» تمام می‌شود)؛ تطابق بدنه قابل سنجش نیست؛ نام‌های سند با سند عربی جور نیست (1 مشترک)); hand: same narration, start and end agree
+5167	12	5	V5	1	5	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (1 مشترک)); hand: same narration, start and end agree
+5168	12	6	V5	1	6	accept	strict fails only on weak signals (واژه‌ی مشترک بدنه با عربی کم (2)); hand: same narration, start and end agree | اعداد ترجمه (دوازده سال، صد و بیست) با عربی (ثماني عشرة، مائة و عشر) فرق دارد؛ خطای خود کتاب، متن عیناً نگه داشته شد
+5170	12	8	V5	1	8	accept	strict fails only on weak signals (واژه‌ی مشترک بدنه با عربی کم (2)); hand: same narration, start and end agree
+5171	12	9	V5	1	9	accept	strict fails only on weak signals (متن عربی بدنه ندارد (با «:» تمام می‌شود)؛ تطابق بدنه قابل سنجش نیست؛ سند با همسایه به همان اندازه جور است (1 در برابر 1)); hand: same narration, start and end agree
+5192	12	3	V5	2	3	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (1 مشترک)); hand: same narration, start and end agree
+5261	12	7	V5	4	7	accept	strict fails only on weak signals (واژه‌ی مشترک بدنه با عربی کم (2)); hand: same narration, start and end agree
+5262	12	8	V5	4	8	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (0 مشترک)); hand: same narration, start and end agree
+5265	12	11	V5	4	11	accept	strict fails only on weak signals (واژه‌ی مشترک بدنه با عربی کم (0)); hand: same narration, start and end agree
+5270	12	16	V5	4	16	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (1 مشترک)); hand: same narration, start and end agree
+5276	12	22	V5	4	22	reject	strict: واژه‌ی مشترک بدنه با عربی کم (0) | hand: ترجمه پرسش و پاسخ دوم (درباره آدم) را دارد که در عربی نیست
+5277	12	23	V5	4	23	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (0 مشترک)؛ واژه‌ی مشترک بدنه با عربی کم (2)); hand: same narration, start and end agree
+5281	12	27	V5	4	27	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (1 مشترک)); hand: same narration, start and end agree
+5294	12	8	V5	6	8	accept	strict fails only on weak signals (واژه‌ی مشترک بدنه با عربی کم (0)); hand: same narration, start and end agree
+6530	18	2	V6	1	2	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (0 مشترک)); hand: same narration, start and end agree
+6531	18	3	V6	1	3	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (0 مشترک)); hand: same narration, start and end agree
+6545	18	17	V6	1	17	accept	strict fails only on weak signals (متن عربی بدنه ندارد (با «:» تمام می‌شود)؛ تطابق بدنه قابل سنجش نیست؛ نام‌های سند با سند عربی جور نیست (1 مشترک)); hand: same narration, start and end agree
+6547	18	19	V6	1	19	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (1 مشترک)); hand: same narration, start and end agree
+6555	18	6	V6	2	6	accept	strict fails only on weak signals (واژه‌ی مشترک بدنه با عربی کم (0)); hand: same narration, start and end agree
+6578	18	6	V6	5	6	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (0 مشترک)); hand: same narration, start and end agree
+6664	18	17	V6	15	17	accept	strict fails only on weak signals (واژه‌ی مشترک بدنه با عربی کم (2)); hand: same narration, start and end agree
+6665	18	18	V6	15	18	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (0 مشترک)؛ واژه‌ی مشترک بدنه با عربی کم (2)); hand: same narration, start and end agree
+6666	18	19	V6	15	19	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (0 مشترک)؛ واژه‌ی مشترک بدنه با عربی کم (0)); hand: same narration, start and end agree
+6667	18	20	V6	15	20	accept	strict fails only on weak signals (واژه‌ی مشترک بدنه با عربی کم (1)); hand: same narration, start and end agree
+8114	28	2	V7	10	3	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (0 مشترک)؛ واژه‌ی مشترک بدنه با عربی کم (0)); hand: same narration, start and end agree
+8118	28	3	V7	11	3	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (1 مشترک)); hand: same narration, start and end agree
+8129	28	4	V7	13	4	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (1 مشترک)); hand: same narration, start and end agree
+8145	28	5	V7	15	5	accept	strict fails only on weak signals (متن عربی بدنه ندارد (با «:» تمام می‌شود)؛ تطابق بدنه قابل سنجش نیست؛ نام‌های سند با سند عربی جور نیست (1 مشترک)); hand: same narration, start and end agree
+8149	28	9	V7	15	9	accept	strict fails only on weak signals (واژه‌ی مشترک بدنه با عربی کم (1)); hand: same narration, start and end agree
+8156	28	16	V7	15	16	accept	strict fails only on weak signals (واژه‌ی مشترک بدنه با عربی کم (2)); hand: same narration, start and end agree
+8160	28	20	V7	15	20	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (0 مشترک)); hand: same narration, start and end agree
+8168	28	1	V7	17	1	accept	strict fails only on weak signals (سند با همسایه به همان اندازه جور است (1 در برابر 1)); hand: same narration, start and end agree
+8171	28	1	V7	19	1	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (1 مشترک)); hand: same narration, start and end agree
+8176	28	1	V7	20	1	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (1 مشترک)); hand: same narration, start and end agree
+8177	28	2	V7	20	2	accept	strict fails only on weak signals (سند با همسایه به همان اندازه جور است (1 در برابر 1)); hand: same narration, start and end agree
+8508	33	4	V7	1	4	accept	strict fails only on weak signals (واژه‌ی مشترک بدنه با عربی کم (0)); hand: same narration, start and end agree | عربی سرآیه‌ی چسبیده‌ی بعدی را هم دارد؛ ترجمه فقط خود روایت است
+8530	33	21	V7	2	21	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (0 مشترک)); hand: same narration, start and end agree
+8531	33	None	V7	3	1	reject	strict: نام‌های سند با سند عربی جور نیست (0 مشترک) | hand: آغاز (سند کامل) و پایان ترجمه با عربی جور نیست
+8536	33	3	V7	5	3	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (1 مشترک)); hand: same narration, start and end agree
+8632	33	9	V7	16	9	accept	strict fails only on weak signals (واژه‌ی مشترک بدنه با عربی کم (1)); hand: same narration, start and end agree
+8650	33	3	V7	19	2	accept	strict fails only on weak signals (متن عربی بدنه ندارد (با «:» تمام می‌شود)؛ تطابق بدنه قابل سنجش نیست); hand: same narration, start and end agree
+8655	33	7	V7	19	7	accept	strict fails only on weak signals (واژه‌ی مشترک بدنه با عربی کم (2)); hand: same narration, start and end agree
+8658	33	10	V7	19	10	accept	strict fails only on weak signals (واژه‌ی مشترک بدنه با عربی کم (0)); hand: same narration, start and end agree
+8659	33	11	V7	19	11	accept	strict fails only on weak signals (سند با همسایه به همان اندازه جور است (4 در برابر 4)); hand: same narration, start and end agree
+8663	33	15	V7	19	15	accept	strict fails only on weak signals (واژه‌ی مشترک بدنه با عربی کم (2)); hand: same narration, start and end agree
+8664	33	16	V7	19	16	accept	strict fails only on weak signals (واژه‌ی مشترک بدنه با عربی کم (1)); hand: same narration, start and end agree
+8665	33	17	V7	19	17	accept	strict fails only on weak signals (متن عربی بدنه ندارد (با «:» تمام می‌شود)؛ تطابق بدنه قابل سنجش نیست); hand: same narration, start and end agree
+8666	33	18	V7	19	18	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (1 مشترک)); hand: same narration, start and end agree
+8670	33	22	V7	19	22	accept	strict fails only on weak signals (متن عربی بدنه ندارد (با «:» تمام می‌شود)؛ تطابق بدنه قابل سنجش نیست); hand: same narration, start and end agree
+8672	33	24	V7	19	24	accept	strict fails only on weak signals (متن عربی بدنه ندارد (با «:» تمام می‌شود)؛ تطابق بدنه قابل سنجش نیست؛ نام‌های سند با سند عربی جور نیست (1 مشترک)); hand: same narration, start and end agree
+8675	33	1	V7	20	1	accept	strict fails only on weak signals (نام‌های سند با سند عربی جور نیست (1 مشترک)); hand: same narration, start and end agree
+8676	33	2	V7	20	2	accept	strict fails only on weak signals (متن عربی بدنه ندارد (با «:» تمام می‌شود)؛ تطابق بدنه قابل سنجش نیست); hand: same narration, start and end agree
+8679	33	5	V7	20	5	accept	strict fails only on weak signals (متن عربی بدنه ندارد (با «:» تمام می‌شود)؛ تطابق بدنه قابل سنجش نیست); hand: same narration, start and end agree

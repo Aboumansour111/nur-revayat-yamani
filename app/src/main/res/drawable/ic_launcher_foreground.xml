@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- پیش‌زمینه‌ی آیکون تطبیقی: ستاره‌ی خاتم جوهری با ستاره‌ی درونی شنگرفی (نسخه خطی مدرن). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <group>
+        <path android:pathData="M54.00,27.00 L61.91,34.91 L73.09,34.91 L73.09,46.09 L81.00,54.00 L73.09,61.91 L73.09,73.09 L61.91,73.09 L54.00,81.00 L46.09,73.09 L34.91,73.09 L34.91,61.91 L27.00,54.00 L34.91,46.09 L34.91,34.91 L46.09,34.91 Z" android:strokeColor="@color/icon_ink" android:strokeWidth="2.6" android:strokeLineJoin="miter" android:fillColor="#00000000"/>
+        <path android:pathData="M61.91,34.91 L59.93,39.68 M73.09,46.09 L68.32,48.07 M73.09,61.91 L68.32,59.93 M61.91,73.09 L59.93,68.32 M46.09,73.09 L48.07,68.32 M34.91,61.91 L39.68,59.93 M34.91,46.09 L39.68,48.07 M46.09,34.91 L48.07,39.68" android:strokeColor="@color/icon_ink" android:strokeWidth="1.2" android:fillColor="#00000000"/>
+        <path android:pathData="M59.93,39.68 L62.39,45.61 L68.32,48.07 L65.86,54.00 L68.32,59.93 L62.39,62.39 L59.93,68.32 L54.00,65.86 L48.07,68.32 L45.61,62.39 L39.68,59.93 L42.14,54.00 L39.68,48.07 L45.61,45.61 L48.07,39.68 L54.00,42.14 Z" android:strokeColor="@color/icon_vermilion" android:strokeWidth="2" android:strokeLineJoin="miter" android:fillColor="#00000000"/>
+        <path android:pathData="M50.60,54.00 A3.4,3.4 0 1,0 57.40,54.00 A3.4,3.4 0 1,0 50.60,54.00 Z" android:fillColor="@color/icon_vermilion"/>
+    </group>
+</vector>

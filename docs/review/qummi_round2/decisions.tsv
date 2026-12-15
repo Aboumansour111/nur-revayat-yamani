@@ -1,0 +1,54 @@
+narration_id	surah	decision	reason
+12027	2	reject	Persian = verse translations 31–33 only; Arabic commentary «أسماء الجبال …» / «فجعل آدم حجة» missing
+12075	2	accept	start, end and content match; nothing missing or extra
+12179	3	reject	different passage (Ibrahim, 3:65–68), not 3:149
+12184	3	reject	different passage («زیغ», 3:7)
+12336	5	reject	runs on to 5:77 «یا اهل الکتاب لا تغلوا»
+12410	6	reject	different passage (6:39)
+12448	6	reject	different passage (6:82–83)
+12460	6	reject	stops at «…الحوایا یعنی جنین»; «أو ما اختلط بعظم… جزيناهم ببغيهم» missing
+12491	7	reject	Arabic ends with «وناداهما ربهما…»; Persian stops at «یخصفان»
+12493	7	accept	start, end and content match; nothing missing or extra
+12563	7	accept	start, end and content match; nothing missing or extra
+12584	8	reject	stops before Abu Jahl's words and «كنا وبنو هاشم…»
+12603	8	accept	start, end and content match; nothing missing or extra
+12604	8	accept	start, end and content match; nothing missing or extra
+12613	9	reject	runs on to 9:22 «…عنده اجر عظیم»
+12767	11	reject	different wording and runs on to 11:75
+13026	17	reject	contains 17:102 (block 13027)
+13027	17	accept	start, end and content match; nothing missing or extra
+13029	17	accept	start, end and content match; nothing missing or extra
+13084	19	accept	start, end and content match; nothing missing or extra
+13277	25	accept	start, end and content match; nothing missing or extra
+13294	25	reject	Arabic second narration (Ali b. Ibrahim «وادياً في جهنم») not identifiable; runs into 25:69
+13357	27	reject	Sulayman's «ليبلوني ءأشكر» part missing
+13426	29	reject	starts with the end of the previous verse
+13610	36	reject	contains 36:72 «وذللناها لهم»
+13704	39	reject	Persian 1,909 chars vs Arabic 3,954; not shown to be the whole block
+13728	39	reject	different passage (39:20)
+13760	41	accept	start, end and content match; nothing missing or extra
+13764	41	accept	start, end and content match; nothing missing or extra
+13886	44	reject	contains 44:45 «کالمهل»
+13920	46	reject	runs on with extra commentary on following verses
+13984	50	reject	Ubayy b. Khalaf narration missing
+14014	51	reject	contains 51:13
+14071	53	reject	contains 53:56
+14075	53	reject	contains 53:60–61
+14101	55	accept	start, end and content match; nothing missing or extra
+14254	69	accept	start, end and content match; nothing missing or extra
+14298	72	accept	start, end and content match; nothing missing or extra
+14315	74	reject	contains 74:21 (block 14316)
+14316	74	reject	«عبس وجهه، وبسر ألقي شدقه» missing
+14323	74	reject	contains 74:47
+14385	80	reject	contains 80:11
+14427	84	accept	start, end and content match; nothing missing or extra
+14451	87	reject	contains 87:11
+14454	87	reject	contains 87:15
+14463	88	reject	starts with 88:15
+14473	89	reject	contains 89:10
+14484	90	reject	starts with 90:1
+14510	93	reject	one of the two Arabic readings missing; contains 93:7
+14514	94	reject	contains 94:5–6
+14516	94	reject	ends with the bare verse line of 94:8 (block 14517)
+14517	94	accept	start, end and content match; nothing missing or extra
+14567	107	reject	starts with 107:6

@@ -1,0 +1,69 @@
+narration_id	surah	num_local	fa_vol	fa_run	fa_item	gap(ar,fa)	strict	decision	reason
+2000	4	None	V3	10	1	2,3	weak	reject	Persian adds the Imam and «in this verse» that the Arabic (قال: قال:) does not have
+2430	4	None	V3	62	36	10,11	pass	accept	read by hand: same narration, start and end agree
+2431	4	None	V3	62	37	10,11	weak	accept	read by hand: same narration, start and end agree
+2435	4	None	V3	63	4	10,11	weak	reject	Arabic data cut (verses replaced by refs); Persian has an exchange («آیا اجازه می‌فرمایید…») missing from the Arabic
+2502	4	None	V3	69	8	8,9	weak	accept	read by hand: same narration, start and end agree
+2692	5	None	V3	3	7	1,2	weak	reject	Arabic holds a second item (verse heading + علي بن إبراهيم gloss); Persian covers only the first
+2754	5	None	V3	10	10	4,3	weak	accept	read by hand: same narration, start and end agree
+2814	5	None	V3	19	10	2,3	weak	accept	read by hand: same narration, start and end agree
+2868	5	None	V3	23	22	5,6	weak	accept	read by hand: same narration, start and end agree
+2900	5	None	V3	29	2	5,3	weak	accept	read by hand: same narration, start and end agree
+3086	5	None	V3	64	20	4,5	weak	accept	read by hand: same narration, start and end agree
+3321	6	None	V4	24	1	4,3	weak	accept	read by hand: same narration, start and end agree
+3423	6	None	V4	33	8	2,3	weak	accept	read by hand: same narration, start and end agree; book has «امام علی» for أبو الحسن: kept verbatim
+3567	6	None	V4	52	10	2,3	weak	reject	Arabic holds a second narration (علي بن عمار); Persian covers only the first
+3568	6	None	V4	52	12	2,3	weak	accept	read by hand: same narration, start and end agree
+3768	7	None	V4	25	2	2,4	weak	accept	read by hand: same narration, start and end agree; Arabic cut at «:» (RATIO_TRUNCATED rule)
+3801	7	None	V4	36	2	4,5	weak	accept	read by hand: same narration, start and end agree; Arabic also holds the next glued verse heading
+4254	8	None	V4	36	2	4,6	weak	accept	read by hand: same narration, start and end agree; Arabic also holds the next glued verse heading
+4497	9	None	V4	27	32	4,3	weak	accept	read by hand: same narration, start and end agree; translator's own gloss at the end kept verbatim
+4499	9	None	V4	27	33	4,3	weak	accept	read by hand: same narration, start and end agree
+5176	12	14	V5	1	14	14,30	weak	accept	read by hand: same narration, start and end agree
+5180	12	18	V5	1	18	14,30	weak	accept	read by hand: same narration, start and end agree
+5185	12	23	V5	1	23	14,30	weak	accept	read by hand: same narration, start and end agree
+5187	12	25	V5	1	25	14,30	weak	accept	read by hand: same narration, start and end agree; Arabic cut at «:»
+6128	17	3	V5	0	3	3,39	weak	accept	read by hand: same narration, start and end agree
+6877	20	1	V6	6	1	4,3	weak	accept	read by hand: same narration, start and end agree
+7003	21	1	V6	7	1	17,15	pass	accept	read by hand: same narration, start and end agree
+7004	21	2	V6	7	2	17,15	pass	accept	read by hand: same narration, start and end agree
+7007	21	5	V6	7	5	17,15	pass	accept	read by hand: same narration, start and end agree
+7011	21	2	V6	8	2	17,15	weak	accept	read by hand: same narration, start and end agree
+7014	21	2	V6	9	2	17,15	pass	accept	read by hand: same narration, start and end agree; book has «امام جعفر صادق» for أبا جعفر: kept verbatim
+7017	21	5	V6	9	5	17,15	pass	accept	read by hand: same narration, start and end agree; Quran verses missing from the Arabic data mid-text only
+7364	23	8	V6	0	9	1,2	weak	reject	Arabic data skips a long passage (يوم التروية etc.) that the Persian has
+7675	24	9	V6	32	9	2,3	weak	accept	read by hand: same narration, start and end agree; Arabic also holds the next glued verse heading
+7786	25	5	V6	32	5	6,4	weak	accept	read by hand: same narration, start and end agree; book has «امام حسین» for أبو عبد الله: kept verbatim
+7787	25	6	V6	32	6	6,4	weak	accept	read by hand: same narration, start and end agree
+8051	27	11	V7	16	11	5,4	pass	accept	read by hand: same narration, start and end agree
+8109	28	1	V7	9	1	6,7	pass	reject	Arabic ends with the next verse's heading and gloss (النكال…); full coverage not certain
+8110	28	3	V7	9	3	6,7	weak	accept	read by hand: same narration, start and end agree
+8136	28	4	V7	14	4	5,6	weak	accept	read by hand: same narration, start and end agree
+8138	28	6	V7	14	6	5,6	weak	accept	read by hand: same narration, start and end agree
+8139	28	7	V7	14	7	5,6	weak	accept	read by hand: same narration, start and end agree
+8594	33	19	V7	10	50	3,43	weak	reject	different chain (ثعلبی… زید بن ارقم) and body: another narration
+8867	36	7	V7	0	7	2,3	weak	reject	Arabic holds the next narration (8896/[8]); Persian covers only the first
+9002	37	14	V7	11	14	3,4	pass	accept	read by hand: same narration, start and end agree; translator's parenthetical kept verbatim
+10599	57	1	V8	14	1	3,4	pass	accept	read by hand: same narration, start and end agree; Quran verses missing from the Arabic data mid-text only
+10876	64	9	V9	10	9	1,5	weak	accept	read by hand: same narration, start and end agree
+2670	5	None	V3	0	9	1,2	weak	reject	part 2: Arabic holds two narrations (glued الشيخ… محمد بن مسلم); Persian has them as items 8 and 9
+2670	5	None	V3	1	1	1,2	weak	reject	part 2: same as above
+5177	12	15	V5	1	21	14,30	weak	reject	part 2: item 21 is 5183 (age of Yusuf, wife of the king)
+5183	12	21	V5	1	21	14,30	weak	accept	part 2 (non-unique or order-conflict gap): read by hand, chain and body agree start to end; chain check counts one name (Abu Hamza); same narration by body, start and end
+5188	12	26	V5	1	21	14,30	weak	reject	part 2: item 21 is 5183
+7082	21	4	V6	25	1	28,24	weak	reject	part 2: different chain (ابن سنان… ابی بصیر و محمد بن مسلم) and body (رجعت)
+7087	21	2	V6	23	2	28,24	pass	accept	part 2 (non-unique or order-conflict gap): read by hand, chain and body agree start to end
+7087	21	2	V6	27	7	28,24	pass	reject	part 2: item 106 is 7107 (chain حسن بن راشد)
+7089	21	4	V6	23	4	28,24	pass	accept	part 2 (non-unique or order-conflict gap): read by hand, chain and body agree start to end
+7091	21	6	V6	23	6	28,24	pass	accept	part 2 (non-unique or order-conflict gap): read by hand, chain and body agree start to end
+7097	21	1	V6	25	2	28,24	weak	accept	part 2 (non-unique or order-conflict gap): read by hand, chain and body agree start to end; book's translation of the return rule kept verbatim
+7098	21	2	V6	26	1	28,24	pass	accept	part 2 (non-unique or order-conflict gap): read by hand, chain and body agree start to end
+7103	21	3	V6	27	3	28,24	weak	accept	part 2 (non-unique or order-conflict gap): read by hand, chain and body agree start to end
+7104	21	4	V6	27	4	28,24	pass	accept	part 2 (non-unique or order-conflict gap): read by hand, chain and body agree start to end
+7105	21	5	V6	27	5	28,24	pass	accept	part 2 (non-unique or order-conflict gap): read by hand, chain and body agree start to end
+7106	21	6	V6	27	6	28,24	pass	accept	part 2 (non-unique or order-conflict gap): read by hand, chain and body agree start to end
+7107	21	7	V6	23	2	28,24	pass	reject	part 2: item 88 is 7087 (chain عبد الله بن عمر)
+7107	21	7	V6	27	7	28,24	pass	accept	part 2 (non-unique or order-conflict gap): read by hand, chain and body agree start to end
+7109	21	9	V6	27	9	28,24	pass	accept	part 2 (non-unique or order-conflict gap): read by hand, chain and body agree start to end
+7111	21	11	V6	23	4	28,24	weak	reject	part 2: item 90 is 7089 (وهب بن منبه)
+7111	21	11	V6	27	11	28,24	weak	accept	part 2 (non-unique or order-conflict gap): read by hand, chain and body agree start to end

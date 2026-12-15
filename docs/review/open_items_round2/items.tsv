@@ -1,0 +1,8 @@
+narration_id	surah	persian_source	strict_check_fail	arabic_sha16	persian_sha16
+9258	39	V7 surah 39 block «24» second item = source line 5405 (same block as 9257)	سند با همسایه به همان اندازه جور است (1 در برابر 1)	4bc944af9cf5cd60	0622b75933b7f3e1
+11651	89	V9 surah 89 block 1 item «2)» = source line 3507	سند با همسایه به همان اندازه جور است (1 در برابر 1)	d0384480b212ae70	891422e1d5dc8a9e
+11949	111	V9 surah 111 item «8.» = source line 4686	واژه‌ی مشترک بدنه با عربی کم (1)	e08989cc77bfee7c	6e061aa40ac7efdc
+11950	111	V9 surah 111 item «9)» first paragraph = source lines 4687+4688 (footnote 3)	واژه‌ی مشترک بدنه با عربی کم (1)	10a9404061af31b9	dc2b14b186177554
+11953	111	V9 surah 111 item «9)» last paragraph = source line 4695 after footnote reference (1), to footnote (2)	واژه‌ی مشترک بدنه با عربی کم (2)	fff91413c3f1cf5d	99a401f7e8485198
+11995	113	V9 surah 113 item «3)» = source line 4913 (Persian closes with the book's «سپس همان حدیث را تا به آخر ذکر کرده است», not in the Arabic data)	سند با همسایه به همان اندازه جور است (1 در برابر 1)	9e8ebea4e270236d	6eef18ea8ac47d12
+11997	113	V9 surah 113 item «6)» = source line 4920	سند با همسایه به همان اندازه جور است (1 در برابر 1)	6985489ebf5d20bf	b8da36562daf8d4f

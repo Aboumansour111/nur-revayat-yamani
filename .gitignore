@@ -1,0 +1,16 @@
+# داده‌های دانلودی اسکریپت ساخت دیتابیس
+tools/.cache/
+__pycache__/
+*.pyc
+
+# دیتابیس ساخته‌شده در زمان بیلد (کامیت نمی‌شود)
+app/src/main/assets/quran.db
+*.db.tmp
+*.db
+
+# Android / Gradle
+.gradle/
+build/
+local.properties
+*.keystore
+*.jks

@@ -1,0 +1,48 @@
+name: build-db
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "tools/**"
+      - ".github/workflows/build-db.yml"
+  pull_request:
+    paths:
+      - "tools/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-db:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Cache downloaded sources
+        uses: actions/cache@v4
+        with:
+          path: tools/.cache
+          key: tafsir-src-v1-${{ hashFiles('tools/build_db.py') }}
+          restore-keys: tafsir-src-v1-
+
+      - name: Build quran.db
+        run: python3 tools/build_db.py app/src/main/assets/quran.db --stats-json build-stats.json
+
+      - name: Check quran.db
+        run: python3 tools/test_build_db.py app/src/main/assets/quran.db
+
+      - name: Upload quran.db
+        uses: actions/upload-artifact@v4
+        with:
+          name: quran-db
+          path: |
+            app/src/main/assets/quran.db
+            build-stats.json
+          retention-days: 14

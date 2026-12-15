@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- رنگ‌های آیکون (ثابت، مستقل از حالت شب). -->
+    <color name="icon_paper">#FFF3ECDD</color>
+    <color name="icon_ink">#FF1C2433</color>
+    <color name="icon_vermilion">#FFB4331F</color>
+</resources>

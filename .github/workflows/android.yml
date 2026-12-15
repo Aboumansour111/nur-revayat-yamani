@@ -1,0 +1,68 @@
+name: android
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "docs/**"
+      - "**.md"
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  debug-apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Cache downloaded sources
+        uses: actions/cache@v4
+        with:
+          path: tools/.cache
+          key: tafsir-src-v1-${{ hashFiles('tools/build_db.py') }}
+          restore-keys: tafsir-src-v1-
+
+      # FTS4 تا SQLite داخلی اندروید (بدون FTS5) دیتابیس را کامل باز کند.
+      - name: Build quran.db (FTS4)
+        run: python3 tools/build_db.py app/src/main/assets/quran.db --fts 4 --stats-json build-stats.json
+
+      - name: Check quran.db
+        run: |
+          python3 tools/test_extract_virtues.py
+          python3 tools/test_extract_burhan_fa.py
+          python3 tools/test_build_db.py app/src/main/assets/quran.db
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Gradle (validates wrapper checksum)
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Assemble debug APK
+        run: ./gradlew --no-daemon :app:assembleDebug
+
+      - name: APK info
+        run: |
+          APK=app/build/outputs/apk/debug/app-debug.apk
+          ls -l "$APK"
+          unzip -lv "$APK" | grep -E "quran.db|classes.*dex" || true
+          echo "APK size: $(stat -c %s "$APK") bytes" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: app-debug
+          path: |
+            app/build/outputs/apk/debug/app-debug.apk
+            build-stats.json
+          retention-days: 14

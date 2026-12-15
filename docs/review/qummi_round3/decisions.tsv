@@ -1,0 +1,101 @@
+narration_id	surah	ayahs	decision	span	reason
+12074	2	183-183	accept	c618 P0-P3	verse 183, first commentary, «شهر رمضان» verse, al-Sadiq on the revelation; matches the whole Arabic, nothing extra
+12076	2	186-186	reject		Persian covers the du'a narration only; the Arabic's second part (2:188 «ولا تأكلوا أموالكم …» and al-'Alim's words) is missing
+12077	2	187-187	accept	c630 P0-P5	verse, Khawwat b. Jubayr story, the young men, verse 187 in full, «حتى يتبين … بياض النهار»; whole Arabic, nothing extra
+12148	3	65-66	accept	c108 P0-P4	3:65 and 3:66 with each gloss (Torah/Injil, suhuf Ibrahim); whole Arabic
+12149	3	67-68	accept	c136 P0-P3	3:67–68 and the 'Umar b. Yazid narration to its closing verse; whole Arabic
+12198	3	195-195	accept	c527 P0-P2	Amir al-Mu'minin, Salman, Abu Dharr and 3:195 to its end; whole Arabic
+12296	4	159-159	reject		every span is the 4:105 theft story (Banu Ubayriq); the Arabic is 4:159 and al-Hajjaj — different passage
+12335	5	71-71	accept	c99 P0-P1	«وحسبوا ألا تكون فتنة» and «فعموا وصموا» with their glosses; whole Arabic (the translator's own phrase «تا ظهور حضرت قائم» is in the book's Persian; kept verbatim)
+12356	6	1-1	reject		Persian is 6:150–151 (fa-in shahidu / ta'alaw atlu); the Arabic is 6:1 and al-Rida on Surat al-An'am — different passage
+12360	6	8-8	reject		Persian is 6:91–92 (wa ma qadaru Allah); the Arabic is 6:8 (law-la unzila 'alayhi malak) — different passage
+12382	6	39-39	reject		no passing span covers the whole Arabic: P0–P5 stops before the Abu Hamza narration, P6–P11 lacks the beginning; the Abu Basir «بولاية علي» part has no Persian here
+12413	6	91-91	reject		P0–P2 stops before «وعلمتم ما لم تعلموا … فيما خاضوا فيه من التكذيب»; P0–P3 runs into 6:92 («وهذا كتاب يعني قرآن», next block)
+12421	6	99-100	reject		P1–P5 misses «وخلقهم وخرقوا له بنين وبنات … موهوا وحرفوا»; P1–P6 runs into 6:101 (bad' al-samawat)
+12433	6	113-113	reject		Persian is 6:92 (umm al-qura) or 6:150–151; the Arabic is 6:113 — different passage
+12565	7	203-203	reject		the only paragraph begins with the gloss of 7:202 («يمدونهم في الغي … », previous verse) before 7:203; extra text from another block
+12602	8	72-72	accept	c69 P0-P2	8:72, inheritance by brotherhood abrogated by «أولوا الأرحام», the A'rab clause; whole Arabic
+12606	9	3-3	reject		P1–P2 lacks «يوم الحج الأكبر هو يوم النحر»; P0 is the translation of 9:6 (another verse)
+12750	11	36-38	reject		long Nuh narration: no passing span covers it whole (spans P0–P5, P4–P9, P9–P14, P15–P22 each cover a piece)
+12785	12	1-2	reject		Persian = verse translations «1 - … 2- …» only; the gloss «أي: كي تعقلوا» is not rendered as commentary
+12796	12	20-20	accept	c164 P1-P2	12:20 with «هیجده درهم» and Abu Basir from al-Rida (twenty dirhams); whole Arabic; P0 (previous verse) left out
+12824	13	20-21	accept	c38 P0-P2	13:20–21 and Muhammad b. al-Fudayl from Abu al-Hasan to «الآية»; whole Arabic; P3 (13:25) left out
+12825	13	22-22	accept	c80 P0-P2	13:22, Abu Basir (ya 'Ali ma min dar …) with the ta'dib note, and the 'Abbas narration; whole Arabic
+12833	13	35-35	reject		the paragraph begins with the gloss of 13:34 («وما لهم من الله من واق», previous block) before 13:35; extra text from another block
+12929	16	68-68	reject		P1 ends with the gloss of 16:69 («يخرج من بطونها شراب … علمی است که از ما …»), not in this Arabic; runs into the next block
+12958	16	120-121	reject		P1–P2 stops before «وهداه إلى صراط مستقيم … الطريق الواضح»; P0 is the end of the previous verse's translation
+13031	17	108-109	reject		P1 alone is this block, but the passing spans all start with P0, the gloss of 17:107 (previous block); P1 alone did not pass the strict check, so not admitted
+13032	17	110-110	reject		three narrations need P1–P7 (7 paragraphs, longer than any passing span); every passing span misses the first or the al-Baqir narration
+13080	19	81-82	accept	c128 P0-P2	19:82 gloss (al-didd al-qarin) and Abu Basir from al-Sadiq to «فقد عبده»; whole Arabic; P3 (19:83) left out
+13082	19	85-86	reject		long Hashr narration: the longest passing span (P2–P7) stops before 'Ali's question «من هؤلاء …» and «هؤلاء شيعتك …»; no span covers the whole Arabic
+13085	19	91-98	reject		the Arabic (19:91–98, verse gloss and three questions) has no single passing span: P4–P7 and P8–P13 each cover a part
+13099	20	85-85	accept	c99 P1-P4	20:85, «by the calf», the thirty days, Iblis, al-Samiri and the dust from Jibra'il's mount, seventy thousand prostrated; whole Arabic; P0 (book subheading) and P5– (next verses) left out
+13215	23	53-53	accept	c59 P0-P1	23:53 and its gloss (a page break splits the sentence); whole Arabic; P2 (23:54) left out
+13302	26	10-10	accept	c335 P0-P1	26:10 and Aban b. 'Uthman from al-Sadiq; whole Arabic
+13309	26	31-33	accept	c397 P0-P3	26:31–33, the serpent, Pharaoh's plea, the white hand, Haman's words; whole Arabic
+13311	26	42-42	reject		P0–P5 begins with the gathering of the sorcerers and their asking for a reward (26:41, previous block); P3–P5 misses «أشارككم في ملكي» and the sorcerers' condition
+13320	26	63-63	reject		long sea-crossing narration: no passing span covers it; the first part (the sea answering «انفلق») is not in any span
+13356	27	38-39	accept	c338 P0-P2	Bilqis's envoy returns, «أيكم يأتيني بعرشها», the 'ifrit, «أريد أسرع من ذلك»; whole Arabic; P3 (Asaf, next block) left out
+13358	27	41-42	reject		P0–P2 misses «أمر أن يتخذ لها بيتاً من قوارير»; P0–P3 adds «قيل لها ادخلي الصرح» (27:44, later block)
+13418	28	85-85	accept	c24 P0-P1	28:85, Hariz from al-Baqir on Jabir (al-raj'a), Abu Khalid al-Kabuli from al-Sajjad; whole Arabic; P2 (28:86) left out
+13428	29	24-24	accept	c67 P0-P1	29:24 and «من المنقطع المعطوف» (a page break splits the verse); whole Arabic
+13465	31	1-5	accept	c43 P6-P7	31:1–5 with «هدى = بيان» and «وأولئك هم المفلحون»; whole Arabic; P0–P5 (the book's numbered verse translations) are not this commentary
+13466	31	6-6	reject		P1–P2 lacks Abu al-Jarud on al-Nadr b. al-Harith; P1–P3 adds 31:7 («وإذا تتلى عليه آياتنا …», later block)
+13705	39	21-21	accept	c131 P0-P2	39:21, yanabi', yahij, hutam glosses; whole Arabic
+13761	41	4-5	reject		P0–P2 stops at «في أكنة»; «مما تدعونا إليه وفي آذاننا وقر … ما لا نفهمه ولا نعقله» missing
+13763	41	7-7	reject		the Aban b. Taghlib narration only; the opening gloss «من لم يدفع الزكاة فهو كافر» is missing
+13846	43	40-41	reject		Yahya b. Sa'id narration only; the second part («أفأنت تسمع الصم … يعني من فلان وفلان») is missing
+13918	46	21-21	accept	c56 P1-P3	46:21 and al-Ahqaf, the well of al-Mu'tasim and al-Mutawakkil, Abu al-Hasan's answer; whole Arabic; P0 (subheading) and P4– (46:22) left out
+13919	46	22-22	accept	c77 P0-P5	46:22 glosses, Hud, seven years without rain, «استغفروا ربكم … مجرمين», the cloud «هذا عارض ممطرنا»; whole Arabic
+13955	48	5-8	accept	c43 P0-P1	48:5–6 («those who denied the truce») and 48:6–8 with the translation; whole Arabic; P2 (48:9) left out
+13971	49	1-1	accept	c37 P0-P1	49:1 and the Banu Tamim delegation; whole Arabic
+13972	49	2-4	accept	c46 P0-P1	49:2–4 («وهم بنو تميم») and «أكثرهم لا يعقلون» (page break; the book's «﴾» kept verbatim); whole Arabic; P2 (49:5) left out
+14042	52	33-33	reject		the paragraph begins with 52:31–32 («تربصوا … أم تأمرهم أحلامهم … بردبارتر از قریش»), previous verses, before 52:33
+14047	52	48-48	accept	c109 P1-P2	52:48, «بحفظنا وحرزنا ونعمتنا» and «صلاة الليل»; whole Arabic; P0 (52:47) left out
+14048	52	49-49	accept	c113 P1	52:49 and Ibn Abi Nasr from al-Rida (idbar al-sujud, idbar al-nujum); whole Arabic
+14052	53	6-9	reject		Persian is 53:55–58 (hadha nadhir, azifat al-azifa); the Arabic is 53:6–9 (dhu mirra, qaba qawsayn) — different passage
+14072	53	56-56	accept	c63 P0-P2	53:56 and Mu'ammar from al-Sadiq on the first dharr; whole Arabic; P3– (53:57) left out
+14076	54	1-1	reject		long block (iqtarabat, shaqq al-qamar, al-Qa'im, Yunus narration): no passing span covers it; P2–P7 stops mid-narration, P5–P9 lacks the start
+14096	55	19-20	reject		P0–P3 contains P1 («يخرج منهما … حسن و حسين» inside the al-Sadiq narration), which this Arabic narration does not have; no span equals the Arabic
+14127	56	39-39	reject		P1 alone is this block, but the passing spans add P0 (56:38, previous block) or P2 (56:40, next block); P1 alone did not pass
+14141	56	90-90	reject		the only passing span (P0–P1) is 56:38–39; the matching paragraph P2 is not in a passing span
+14143	56	92-96	reject		P1–P2 lack the second gloss («في قبره … في الآخرة»); P1–P3 adds the Abu Basir narration on «فأما إن كان من المقربين فروح وريحان» (56:88–89), not in this Arabic
+14146	57	4-7	accept	c68 P1-P4	57:4 «six times», 57:4 to 57:7 «محكم», al-Sadiq on loan and alms; whole Arabic; P0 (57:6) left out
+14147	57	12-12	accept	c97 P0-P1	57:12 and the dividing of light (page break mid-sentence); whole Arabic
+14160	58	10-10	reject		long narration of Fatima's dream: no passing span covers it; every span stops before the Jibra'il / «زها» part or lacks the start
+14242	69	1-3	accept	c33 P3	69:1–3 and «وحاق بآل فرعون سوء العذاب»; whole Arabic; P0–P2 (numbered verse translations 4–6) not this commentary
+14243	69	5-6	reject		the paragraph begins with 69:4 («كذبت ثمود وعاد بالقارعة …», previous block) before 69:5–6
+14290	72	10-10	accept	c303 P0	al-Husayn b. Ziyad from al-Sadiq on 72:10 (Mu'awiya and al-Hasan); whole Arabic; P1 (Jabir, 72:16) left out
+14291	72	13-13	accept	c120 P0	72:13, bakhs = naqsan, rahaq = 'adhab; whole Arabic; P1 (72:11) left out
+14294	72	16-16	reject		P0 is the gloss only; the Jabir narration of this block is a paragraph elsewhere (not in any span), and both spans add 72:17–19 glosses
+14296	72	18-18	reject		P1–P2 lack the opening gloss «الأحد مع آل محمد …»; P0 is 72:15 (al-qasitun); longer spans run into 72:19
+14297	72	19-19	reject		the two glosses of 72:19 are two separate places in the book (P0–P1 and P2–P5); no single span covers the Arabic
+14300	72	23-24	reject		P0–P5 lacks «القائم وأمير المؤمنين في الرجعة» and Amir al-Mu'minin's words to Zufar
+14302	72	26-27	reject		P4–P5 lack the second part («يخبر الله رسوله … القائم والرجعة والقيامة») and P5 adds 72:28 («ليعلم أن قد أبلغوا …»); longer spans add 72:28 and 72:17
+14317	74	23-26	reject		P2–P4 lack «سقر: واد في النار»; P0–P4 and P1–P4 add 74:21–22 (previous verses)
+14318	74	29-31	accept	c296 P1-P3	74:29–31, «تلوح عليه فتحرقه», nineteen angels, «لكل رجل تسعة عشر»; whole Arabic; P0 (74:28) and P4– (74:11–) left out
+14322	74	44-44	reject		P1 alone is this block, but both passing spans start with P0 (74:43, previous block)
+14426	84	3-4	reject		P1–P2 are this block, but both passing spans start with P0 (84:2 «حقت», previous block)
+14448	87	2-3	accept	c96 P1	87:2–3 and «قدر الأشياء بالتقدير الأول»; whole Arabic
+14449	87	5-5	accept	c109 P1-P2	87:5 «فجعله» after its coming out, «غثاء أحوى» withered and black; whole Arabic; P0 (87:4) left out
+14453	87	13-13	accept	c150 P1	87:13 and «ويأتيه الموت من كل مكان وما هو بميت»; whole Arabic
+14456	88	1-5	reject		P0–P3 lack the Abu Hamza narration («من خالفكم وإن تعبد واجتهد …»); longer spans add 88:6–8
+14471	89	3-3	accept	c74 P1-P3	89:3 shaf' two rak'as, watr one, and the second report (al-Hasan, al-Husayn, Amir al-Mu'minin); whole Arabic
+14488	90	6-6	reject		P0–P1 lack the last gloss («الذي جهز به النبي في جيش العسرة»); longer spans add 90:10–18
+14489	90	8-8	reject		P1 alone is this block, but the passing spans add P0 (90:7) or P2 (90:9, the next block)
+14490	90	9-9	accept	c229 P5-P6	90:9 «ولساناً … أمير المؤمنين», «وشفتين … الحسن والحسين»; whole Arabic; P7 (90:10) left out
+14492	90	11-12	reject		the two glosses of 90:11–12 stand in two places in the book (P1 and P4); each passing span covers one of them plus another verse
+14497	90	19-19	accept	c187 P1-P2	90:19, «خالفوا أمير المؤمنين», «المشئمة أعداء آل محمد»; whole Arabic; P0 (90:18) and P3 (90:20) left out
+14504	92	14-16	reject		the al-Sadiq narration (P5) is separated from the glosses (P1–P2) by 92:17–21 (P3–P4); every span covering both adds those verses
+14513	94	1-1	accept	c48 P2	94:1 «بعلي فجعلناه وصيك» and the conquest of Mecca; whole Arabic; P0–P1 (numbered verse translations) and P3 (94:2) left out
+14529	97	1-1	reject		P2 alone is this block, but the passing spans add P1 (numbered translation of 97:5) or P3 (97:2, next block); P2 alone did not pass
+14530	97	2-2	accept	c37 P0-P1	97:2 and the decreeing of terms and provisions «فيها يفرق كل أمر حكيم … إلى سنة» (page break mid-sentence); whole Arabic
+14531	97	3-3	accept	c54 P0	97:3, the dream of the apes on the minbar, Banu Umayya; whole Arabic; P1– (97:5) left out
+14549	101	4-5	accept	c73 P0-P1	101:4–5 and «العهن الصوف»; whole Arabic; P2 (101:6) left out
+14550	101	7-8	reject		P2 alone is this block, but the passing spans add P1 (101:6, previous) or P3 (101:9, next)
+14564	107	1-1	accept	c43 P2-P3	107:1 «نزلت في أبي جهل وكفار قريش» (page break mid-sentence); whole Arabic; P0–P1 (numbered translations) and P4 (107:2) left out
+14565	107	3-3	reject		P2 alone is this block, but both passing spans add 107:1–2 (P0–P1)
+14566	107	4-5	accept	c66 P1-P2	107:4–5 «التاركين … يسهو» and al-Sadiq on delaying prayer; whole Arabic; P0 (107:3) and P3– (107:6–7) left out
+14572	111	4-4	accept	c37 P0-P1	111:4, Umm Jamil bint Sakhr, «احتطبت على رسول الله»; whole Arabic; P2 (111:5) left out
+14573	111	5-5	accept	c47 P0-P2	111:5 «في عنقها», «من نار», 'Abd Manaf; whole Arabic
+14577	114	2-4	accept	c46 P2-P6	114:2–4, «الشيطان يعدكم الفقر», al-Sadiq on the two ears of the heart, Bakr b. Muhammad on the Mu'awwidhatayn, Ibn 'Abbas on al-khannas; whole Arabic; P1 (114:1) and P7 (114:5–6) left out

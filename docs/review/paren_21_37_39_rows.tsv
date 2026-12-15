@@ -1,0 +1,23 @@
+kind	surah	num_global	narration_id	old_chars	new_chars	in_db_before	in_db_after	verdict
+cut	21	7134	7020	6423	2039	1	1	correct: old text = this narration + the next «n)» narration(s); cut exactly before the next «n)»
+cut	21	7169	7060	3348	1661	0	1	correct: old text = this narration + the next «n)» narration(s); cut exactly before the next «n)»
+cut	21	7174	7067	1336	1025	0	1	correct: old text = this narration + the next «n)» narration(s); cut exactly before the next «n)»
+cut	21	7176	7069	1538	965	1	1	correct: old text = this narration + the next «n)» narration(s); cut exactly before the next «n)»
+cut	37	8961	8938	2117	749	0	1	correct: old text = this narration + the next «n)» narration(s); cut exactly before the next «n)»
+cut	37	8984	8963	1058	734	1	1	correct: old text = this narration + the next «n)» narration(s); cut exactly before the next «n)»
+cut	37	8986	8966	5544	1335	0	1	correct: old text = this narration + the next «n)» narration(s); cut exactly before the next «n)»
+cut	37	9005	8984	6195	3390	0	0	correct: old text = this narration + the next «n)» narration(s); cut exactly before the next «n)»
+cut	37	9051	9030	2246	2094	0	1	correct: old text = this narration + the next «n)» narration(s); cut exactly before the next «n)»
+cut	37	9059	9038	2103	1981	1	1	correct: old text = this narration + the next «n)» narration(s); cut exactly before the next «n)»
+cut	38	9102	9079	2147	756	1	1	correct: old text = this narration + the next «n)» narration(s); cut exactly before the next «n)»
+cut	38	9109	9087	10576	5803	0	0	correct: old text = this narration + the next «n)» narration(s); cut exactly before the next «n)»
+kept	21	7106	6987	483	0	0	0	old wrong (translation of another narration; rejected by content check before and after); plain «n)» parse gave nothing
+kept	21	7132	7018	477	95	0	0	old wrong (Muhammad b. al-Abbas text on an Ali b. Ibrahim narration; rejected); plain «n)» parse was right — not applied (rule: keep earlier rows)
+kept	21	7181	7077	524	0	1	1	old right (in DB); plain «n)» parse dropped it — kept
+kept	21	7182	7078	406	0	1	1	old right (in DB); plain «n)» parse dropped it — kept
+kept	21	7213	7113	4908	391	1	1	old wrong, already blacklisted (id 7113) and replaced by manual pair; plain «n)» parse also wrong — kept
+kept	21	7216	7116	681	0	0	0	old right by chain (rejected by content check); plain «n)» parse dropped it — kept
+kept	39	9182	9160	392	578	0	0	old wrong (rejected); plain «n)» parse was right — not applied
+kept	39	9199	9181	596	624	0	0	old wrong (rejected); plain «n)» parse was right — not applied
+kept	39	9228	9215	1215	369	0	0	old wrong (rejected); its text is now correctly row 9276 (id 9272, in DB)
+kept	39	9263	9257	12860	504	0	0	old wrong (rejected); plain «n)» parse also wrong — kept

@@ -1,0 +1,748 @@
+2: verses 29-34 touch 2 blocks and could not be split; left out
+2: verses 85-85 touch no ar.qummi block; left out
+2: verses 142-149 touch 2 blocks and could not be split; left out
+2: verses 171-171 touch no ar.qummi block; left out
+2: verses 175-175 touch no ar.qummi block; left out
+2: verses 183-187 touch 4 blocks and could not be split; left out
+2: verses 188-188 touch no ar.qummi block; left out
+2: verses 216-216 touch no ar.qummi block; left out
+2: verses 219-219 touch no ar.qummi block; left out
+2: verses 246-249 touch 2 blocks and could not be split; left out
+2: block 13 (verses 31-33) has no translation section
+2: block 14 (verses 34-34) has no translation section
+2: block 34 (verses 84-84) has no translation section
+2: block 48 (verses 142-142) has no translation section
+2: block 49 (verses 143-143) has no translation section
+2: block 53 (verses 170-170) has no translation section
+2: block 60 (verses 183-183) has no translation section
+2: block 61 (verses 184-184) has no translation section
+2: block 62 (verses 186-186) has no translation section
+2: block 63 (verses 187-187) has no translation section
+2: block 72 (verses 215-215) has no translation section
+2: block 93 (verses 246-246) has no translation section
+2: block 96 (verses 254-254) has no translation section
+2: block 108 (verses 275-275) has no translation section
+3: verses 6-6 touch no ar.qummi block; left out
+3: verses 7-7 touch no ar.qummi block; left out
+3: verses 8-8 touch no ar.qummi block; left out
+3: verses 10-11 touch no ar.qummi block; left out
+3: verses 65-68 touch 2 blocks and could not be split; left out
+3: verses 69-70 touch no ar.qummi block; left out
+3: verses 81-83 touch 2 blocks and could not be split; left out
+3: verses 123-123 touch no ar.qummi block; left out
+3: verses 149-151 touch 2 blocks and could not be split; left out
+3: verses 173-174 touch no ar.qummi block; left out
+3: verses 193-197 touch 3 blocks and could not be split; left out
+3: block 20 (verses 65-66) has no translation section
+3: block 21 (verses 67-68) has no translation section
+3: block 25 (verses 77-77) has no translation section
+3: block 29 (verses 83-83) has no translation section
+3: block 33 (verses 93-93) has no translation section
+3: block 47 (verses 142-142) has no translation section
+3: block 51 (verses 149-149) has no translation section
+3: block 52 (verses 150-151) has no translation section
+3: block 53 (verses 152-152) has no translation section
+3: block 57 (verses 159-160) has no translation section
+3: block 70 (verses 195-195) has no translation section
+3: block 71 (verses 196-197) has no translation section
+4: verses 57-59 touch 3 blocks and could not be split; left out
+4: verses 107-115 touch 5 blocks and could not be split; left out
+4: verses 162-162 touch no ar.qummi block; left out
+4: block 40 (verses 57-57) has no translation section
+4: block 41 (verses 58-58) has no translation section
+4: block 42 (verses 59-59) has no translation section
+4: block 72 (verses 109-112) has no translation section
+4: block 73 (verses 113-113) has no translation section
+4: block 74 (verses 114-114) has no translation section
+4: block 75 (verses 115-115) has no translation section
+4: block 94 (verses 159-159) has no translation section
+4: block 100 (verses 174-174) has no translation section
+5: verses 20-24 touch 2 blocks and could not be split; left out
+5: verses 71-77 touch 3 blocks and could not be split; left out
+5: verses 78-81 touch 3 blocks and could not be split; left out
+5: block 8 (verses 13-13) has no translation section
+5: block 12 (verses 20-20) has no translation section
+5: block 27 (verses 62-62) has no translation section
+5: block 31 (verses 71-71) has no translation section
+5: block 32 (verses 75-75) has no translation section
+5: block 33 (verses 77-77) has no translation section
+5: block 34 (verses 78-78) has no translation section
+5: block 35 (verses 79-79) has no translation section
+6: verses 8-11 touch 3 blocks and could not be split; left out
+6: verses 27-31 touch 3 blocks and could not be split; left out
+6: verses 39-44 touch 5 blocks and could not be split; left out
+6: verses 55-57 touch 2 blocks and could not be split; left out
+6: verses 82-83 touch no ar.qummi block; left out
+6: verses 88-92 touch 5 blocks and could not be split; left out
+6: verses 99-101 touch 2 blocks and could not be split; left out
+6: verses 113-114 touch 2 blocks and could not be split; left out
+6: verses 118-118 touch no ar.qummi block; left out
+6: verses 133-134 touch 2 blocks and could not be split; left out
+6: verses 146-147 touch 2 blocks and could not be split; left out
+6: verses 148-151 touch 4 blocks and could not be split; left out
+6: verses 162-164 touch 2 blocks and could not be split; left out
+6: block 0 (verses 1-1) has no translation section
+6: block 4 (verses 8-8) has no translation section
+6: block 5 (verses 9-10) has no translation section
+6: block 6 (verses 11-11) has no translation section
+6: block 17 (verses 27-27) has no translation section
+6: block 18 (verses 28-28) has no translation section
+6: block 19 (verses 29-31) has no translation section
+6: block 26 (verses 39-39) has no translation section
+6: block 27 (verses 40-40) has no translation section
+6: block 28 (verses 41-41) has no translation section
+6: block 29 (verses 42-42) has no translation section
+6: block 30 (verses 43-44) has no translation section
+6: block 38 (verses 55-55) has no translation section
+6: block 39 (verses 56-57) has no translation section
+6: block 54 (verses 88-88) has no translation section
+6: block 55 (verses 89-89) has no translation section
+6: block 56 (verses 90-90) has no translation section
+6: block 57 (verses 91-91) has no translation section
+6: block 58 (verses 92-92) has no translation section
+6: block 65 (verses 99-100) has no translation section
+6: block 66 (verses 101-101) has no translation section
+6: block 77 (verses 113-113) has no translation section
+6: block 78 (verses 114-114) has no translation section
+6: block 88 (verses 126-126) has no translation section
+6: block 94 (verses 132-132) has no translation section
+6: block 95 (verses 133-133) has no translation section
+6: block 96 (verses 134-134) has no translation section
+6: block 105 (verses 146-146) has no translation section
+6: block 106 (verses 147-148) has no translation section
+6: block 107 (verses 149-149) has no translation section
+6: block 108 (verses 150-150) has no translation section
+6: block 109 (verses 151-151) has no translation section
+6: block 120 (verses 162-163) has no translation section
+6: block 121 (verses 164-164) has no translation section
+7: verses 19-21 touch 2 blocks and could not be split; left out
+7: verses 22-23 touch 2 blocks and could not be split; left out
+7: verses 46-51 touch 5 blocks and could not be split; left out
+7: verses 130-130 touch no ar.qummi block; left out
+7: verses 149-153 touch 2 blocks and could not be split; left out
+7: verses 189-203 touch 7 blocks and could not be split; left out
+7: block 11 (verses 19-19) has no translation section
+7: block 12 (verses 20-21) has no translation section
+7: block 13 (verses 22-22) has no translation section
+7: block 14 (verses 23-23) has no translation section
+7: block 15 (verses 24-24) has no translation section
+7: block 32 (verses 46-46) has no translation section
+7: block 33 (verses 47-48) has no translation section
+7: block 34 (verses 49-49) has no translation section
+7: block 35 (verses 50-50) has no translation section
+7: block 36 (verses 51-51) has no translation section
+7: block 60 (verses 149-149) has no translation section
+7: block 61 (verses 150-153) has no translation section
+7: block 82 (verses 189-191) has no translation section
+7: block 83 (verses 194-198) has no translation section
+7: block 84 (verses 199-199) has no translation section
+7: block 85 (verses 200-200) has no translation section
+7: block 86 (verses 201-201) has no translation section
+7: block 87 (verses 202-202) has no translation section
+7: block 88 (verses 203-203) has no translation section
+8: verses 5-11 touch 3 blocks and could not be split; left out
+8: verses 32-34 touch 3 blocks and could not be split; left out
+8: verses 72-75 touch 3 blocks and could not be split; left out
+8: block 2 (verses 5-8) has no translation section
+8: block 3 (verses 9-10) has no translation section
+8: block 9 (verses 19-19) has no translation section
+8: block 16 (verses 32-32) has no translation section
+8: block 17 (verses 33-33) has no translation section
+8: block 18 (verses 34-34) has no translation section
+8: block 24 (verses 48-49) has no translation section
+8: block 25 (verses 50-50) has no translation section
+8: block 33 (verses 70-71) has no translation section
+8: block 34 (verses 72-72) has no translation section
+8: block 35 (verses 73-73) has no translation section
+8: block 36 (verses 75-75) has no translation section
+9: verses 3-6 touch 3 blocks and could not be split; left out
+9: verses 17-18 touch 2 blocks and could not be split; left out
+9: verses 19-22 touch 3 blocks and could not be split; left out
+9: verses 53-57 touch 2 blocks and could not be split; left out
+9: block 1 (verses 3-3) has no translation section
+9: block 2 (verses 4-5) has no translation section
+9: block 3 (verses 6-6) has no translation section
+9: block 6 (verses 17-17) has no translation section
+9: block 7 (verses 18-18) has no translation section
+9: block 8 (verses 19-19) has no translation section
+9: block 9 (verses 20-20) has no translation section
+9: block 10 (verses 21-22) has no translation section
+9: block 29 (verses 54-55) has no translation section
+9: block 30 (verses 56-57) has no translation section
+9: block 33 (verses 60-60) has no translation section
+9: block 45 (verses 81-92) has no translation section
+9: block 46 (verses 93-93) has no translation section
+9: block 60 (verses 117-117) has no translation section
+9: block 61 (verses 118-118) has no translation section
+9: block 66 (verses 123-123) has no translation section
+10: verses 36-38 touch no ar.qummi block; left out
+10: verses 51-53 touch 2 blocks and could not be split; left out
+10: verses 55-58 touch 3 blocks and could not be split; left out
+10: block 5 (verses 11-11) has no translation section
+10: block 9 (verses 15-15) has no translation section
+10: block 10 (verses 16-16) has no translation section
+10: block 24 (verses 51-52) has no translation section
+10: block 25 (verses 53-53) has no translation section
+10: block 27 (verses 55-56) has no translation section
+10: block 28 (verses 57-57) has no translation section
+10: block 29 (verses 58-58) has no translation section
+11: verses 13-14 touch 2 blocks and could not be split; left out
+11: verses 27-28 touch 2 blocks and could not be split; left out
+11: verses 36-49 touch 11 blocks and could not be split; left out
+11: verses 69-83 touch 5 blocks and could not be split; left out
+11: verses 111-112 touch 2 blocks and could not be split; left out
+11: block 8 (verses 13-13) has no translation section
+11: block 9 (verses 14-14) has no translation section
+11: block 17 (verses 27-27) has no translation section
+11: block 18 (verses 28-28) has no translation section
+11: block 21 (verses 36-38) has no translation section
+11: block 22 (verses 40-40) has no translation section
+11: block 23 (verses 41-41) has no translation section
+11: block 24 (verses 42-42) has no translation section
+11: block 25 (verses 43-43) has no translation section
+11: block 26 (verses 44-44) has no translation section
+11: block 27 (verses 45-45) has no translation section
+11: block 28 (verses 46-46) has no translation section
+11: block 29 (verses 47-47) has no translation section
+11: block 30 (verses 48-48) has no translation section
+11: block 31 (verses 49-49) has no translation section
+11: block 38 (verses 69-70) has no translation section
+11: block 39 (verses 71-71) has no translation section
+11: block 40 (verses 72-72) has no translation section
+11: block 41 (verses 73-78) has no translation section
+11: block 42 (verses 79-83) has no translation section
+11: block 49 (verses 111-111) has no translation section
+11: block 50 (verses 112-112) has no translation section
+12: verses 1-8 touch 6 blocks and could not be split; left out
+12: verses 15-17 touch 2 blocks and could not be split; left out
+12: verses 18-20 touch 2 blocks and could not be split; left out
+12: verses 35-63 touch 3 blocks and could not be split; left out
+12: block 0 (verses 1-2) has no translation section
+12: block 1 (verses 3-3) has no translation section
+12: block 2 (verses 4-4) has no translation section
+12: block 3 (verses 5-5) has no translation section
+12: block 4 (verses 6-6) has no translation section
+12: block 5 (verses 8-8) has no translation section
+12: block 9 (verses 15-15) has no translation section
+12: block 10 (verses 17-18) has no translation section
+12: block 11 (verses 20-20) has no translation section
+12: block 15 (verses 35-42) has no translation section
+12: block 16 (verses 43-57) has no translation section
+13: verses 20-25 touch 4 blocks and could not be split; left out
+13: verses 34-35 touch 2 blocks and could not be split; left out
+13: block 14 (verses 20-21) has no translation section
+13: block 15 (verses 22-22) has no translation section
+13: block 16 (verses 23-23) has no translation section
+13: block 17 (verses 25-25) has no translation section
+13: block 22 (verses 34-34) has no translation section
+13: block 23 (verses 35-35) has no translation section
+14: verses 31-31 touch no ar.qummi block; left out
+14: verses 42-43 touch 2 blocks and could not be split; left out
+14: block 21 (verses 42-42) has no translation section
+14: block 22 (verses 43-43) has no translation section
+15: verses 88-88 touch no ar.qummi block; left out
+16: verses 25-25 touch no ar.qummi block; left out
+16: verses 47-47 touch no ar.qummi block; left out
+16: verses 49-51 touch 2 blocks and could not be split; left out
+16: verses 52-53 touch 2 blocks and could not be split; left out
+16: verses 65-65 touch no ar.qummi block; left out
+16: verses 68-69 touch 2 blocks and could not be split; left out
+16: verses 120-123 touch 2 blocks and could not be split; left out
+16: block 15 (verses 22-22) has no translation section
+16: block 32 (verses 49-50) has no translation section
+16: block 33 (verses 51-51) has no translation section
+16: block 34 (verses 52-52) has no translation section
+16: block 35 (verses 53-53) has no translation section
+16: block 42 (verses 68-68) has no translation section
+16: block 43 (verses 69-69) has no translation section
+16: block 48 (verses 76-76) has no translation section
+16: block 71 (verses 120-121) has no translation section
+16: block 72 (verses 123-123) has no translation section
+17: verses 9-10 touch 2 blocks and could not be split; left out
+17: verses 41-43 touch 3 blocks and could not be split; left out
+17: verses 101-102 touch 2 blocks and could not be split; left out
+17: verses 106-110 touch 4 blocks and could not be split; left out
+17: block 7 (verses 9-9) has no translation section
+17: block 8 (verses 10-10) has no translation section
+17: block 17 (verses 23-23) has no translation section
+17: block 24 (verses 33-33) has no translation section
+17: block 31 (verses 41-41) has no translation section
+17: block 32 (verses 42-42) has no translation section
+17: block 33 (verses 43-43) has no translation section
+17: block 52 (verses 76-76) has no translation section
+17: block 63 (verses 101-101) has no translation section
+17: block 64 (verses 102-102) has no translation section
+17: block 66 (verses 106-106) has no translation section
+17: block 67 (verses 107-107) has no translation section
+17: block 68 (verses 108-109) has no translation section
+17: block 69 (verses 110-110) has no translation section
+18: verses 29-31 touch 2 blocks and could not be split; left out
+18: block 14 (verses 29-29) has no translation section
+18: block 16 (verses 45-46) has no translation section
+19: verses 80-86 touch 3 blocks and could not be split; left out
+19: verses 90-98 touch 2 blocks and could not be split; left out
+19: block 19 (verses 81-82) has no translation section
+19: block 20 (verses 83-84) has no translation section
+19: block 21 (verses 85-86) has no translation section
+19: block 23 (verses 90-90) has no translation section
+19: block 24 (verses 91-98) has no translation section
+20: verses 85-98 touch 5 blocks and could not be split; left out
+20: verses 103-107 touch 3 blocks and could not be split; left out
+20: block 14 (verses 85-85) has no translation section
+20: block 15 (verses 86-86) has no translation section
+20: block 16 (verses 90-91) has no translation section
+20: block 17 (verses 92-96) has no translation section
+20: block 18 (verses 97-98) has no translation section
+20: block 20 (verses 103-103) has no translation section
+20: block 21 (verses 104-104) has no translation section
+21: verses 1-2 touch 2 blocks and could not be split; left out
+21: verses 22-23 touch 2 blocks and could not be split; left out
+21: block 0 (verses 1-1) has no translation section
+21: block 9 (verses 22-22) has no translation section
+21: block 10 (verses 23-23) has no translation section
+23: verses 50-52 touch 2 blocks and could not be split; left out
+23: verses 53-60 touch 4 blocks and could not be split; left out
+23: verses 106-108 touch 2 blocks and could not be split; left out
+23: block 15 (verses 50-50) has no translation section
+23: block 16 (verses 51-52) has no translation section
+23: block 17 (verses 53-53) has no translation section
+23: block 18 (verses 54-54) has no translation section
+23: block 19 (verses 55-55) has no translation section
+23: block 20 (verses 57-60) has no translation section
+23: block 35 (verses 106-106) has no translation section
+23: block 36 (verses 108-108) has no translation section
+25: verses 24-25 touch 2 blocks and could not be split; left out
+25: verses 67-67 touch no ar.qummi block; left out
+25: verses 68-72 touch 3 blocks and could not be split; left out
+25: block 8 (verses 24-24) has no translation section
+25: block 9 (verses 25-25) has no translation section
+25: block 26 (verses 68-68) has no translation section
+25: block 27 (verses 69-71) has no translation section
+25: block 28 (verses 72-72) has no translation section
+26: verses 10-36 touch 9 blocks and could not be split; left out
+26: verses 38-63 touch 11 blocks and could not be split; left out
+26: verses 90-91 touch no ar.qummi block; left out
+26: verses 153-153 touch no ar.qummi block; left out
+26: verses 168-168 touch no ar.qummi block; left out
+26: verses 176-176 touch no ar.qummi block; left out
+26: verses 196-196 touch no ar.qummi block; left out
+26: block 3 (verses 10-10) has no translation section
+26: block 4 (verses 18-19) has no translation section
+26: block 5 (verses 20-22) has no translation section
+26: block 6 (verses 23-23) has no translation section
+26: block 7 (verses 24-24) has no translation section
+26: block 8 (verses 25-25) has no translation section
+26: block 10 (verses 29-29) has no translation section
+26: block 11 (verses 31-33) has no translation section
+26: block 12 (verses 34-38) has no translation section
+26: block 13 (verses 42-42) has no translation section
+26: block 14 (verses 43-44) has no translation section
+26: block 15 (verses 46-46) has no translation section
+26: block 16 (verses 47-48) has no translation section
+26: block 17 (verses 49-49) has no translation section
+26: block 18 (verses 50-51) has no translation section
+26: block 19 (verses 52-52) has no translation section
+26: block 20 (verses 54-56) has no translation section
+26: block 21 (verses 57-62) has no translation section
+26: block 22 (verses 63-63) has no translation section
+26: block 31 (verses 128-128) has no translation section
+26: block 32 (verses 130-130) has no translation section
+26: block 35 (verses 185-185) has no translation section
+27: verses 17-44 touch 14 blocks and could not be split; left out
+27: block 4 (verses 22-22) has no translation section
+27: block 5 (verses 23-23) has no translation section
+27: block 6 (verses 24-24) has no translation section
+27: block 7 (verses 25-25) has no translation section
+27: block 8 (verses 27-28) has no translation section
+27: block 9 (verses 29-29) has no translation section
+27: block 10 (verses 30-31) has no translation section
+27: block 11 (verses 32-34) has no translation section
+27: block 12 (verses 36-37) has no translation section
+27: block 13 (verses 38-39) has no translation section
+27: block 14 (verses 40-40) has no translation section
+27: block 15 (verses 41-42) has no translation section
+27: block 16 (verses 44-44) has no translation section
+28: verses 7-22 touch 7 blocks and could not be split; left out
+28: verses 23-31 touch 9 blocks and could not be split; left out
+28: verses 68-69 touch 2 blocks and could not be split; left out
+28: verses 85-86 touch 2 blocks and could not be split; left out
+28: block 2 (verses 7-7) has no translation section
+28: block 3 (verses 9-9) has no translation section
+28: block 4 (verses 10-11) has no translation section
+28: block 5 (verses 12-12) has no translation section
+28: block 6 (verses 13-13) has no translation section
+28: block 7 (verses 15-19) has no translation section
+28: block 8 (verses 20-21) has no translation section
+28: block 9 (verses 23-23) has no translation section
+28: block 10 (verses 24-24) has no translation section
+28: block 11 (verses 25-25) has no translation section
+28: block 12 (verses 26-26) has no translation section
+28: block 13 (verses 27-27) has no translation section
+28: block 14 (verses 28-28) has no translation section
+28: block 15 (verses 29-29) has no translation section
+28: block 16 (verses 30-30) has no translation section
+28: block 30 (verses 68-68) has no translation section
+28: block 31 (verses 69-69) has no translation section
+28: block 38 (verses 85-85) has no translation section
+28: block 39 (verses 86-86) has no translation section
+29: verses 16-24 touch 3 blocks and could not be split; left out
+29: verses 29-29 touch no ar.qummi block; left out
+29: verses 41-45 touch 3 blocks and could not be split; left out
+29: block 5 (verses 16-17) has no translation section
+29: block 6 (verses 18-23) has no translation section
+29: block 7 (verses 24-24) has no translation section
+29: block 13 (verses 41-41) has no translation section
+29: block 14 (verses 43-43) has no translation section
+29: block 15 (verses 45-45) has no translation section
+31: verses 1-7 touch 3 blocks and could not be split; left out
+31: block 0 (verses 1-5) has no translation section
+31: block 1 (verses 6-6) has no translation section
+31: block 2 (verses 7-7) has no translation section
+fa: surah heading «تفسیر سوره محمد صلى الله عليه و سلم» / intro «47- سورة محمد صلی الله علیه و آله مدینه »: using 47
+32: block 7 (verses 15-15) has no translation section
+32: block 11 (verses 21-21) has no translation section
+33: block 19 (verses 52-52) has no translation section
+34: block 9 (verses 14-14) has no translation section
+35: verses 43-43 touch no ar.qummi block; left out
+36: verses 18-18 touch no ar.qummi block; left out
+36: verses 71-72 touch 2 blocks and could not be split; left out
+36: verses 77-77 touch no ar.qummi block; left out
+36: verses 80-83 touch 2 blocks and could not be split; left out
+36: block 29 (verses 71-71) has no translation section
+36: block 30 (verses 72-72) has no translation section
+36: block 33 (verses 76-76) has no translation section
+36: block 36 (verses 80-80) has no translation section
+36: block 37 (verses 81-82) has no translation section
+37: verses 70-70 touch no ar.qummi block; left out
+37: verses 146-146 touch no ar.qummi block; left out
+37: verses 165-170 touch 2 blocks and could not be split; left out
+37: block 40 (verses 165-166) has no translation section
+37: block 41 (verses 167-170) has no translation section
+38: verses 78-85 touch 3 blocks and could not be split; left out
+38: block 5 (verses 13-13) has no translation section
+38: block 29 (verses 76-76) has no translation section
+38: block 30 (verses 79-81) has no translation section
+38: block 31 (verses 82-83) has no translation section
+38: block 32 (verses 84-85) has no translation section
+39: verses 20-22 touch 3 blocks and could not be split; left out
+39: block 8 (verses 20-20) has no translation section
+39: block 9 (verses 21-21) has no translation section
+39: block 10 (verses 22-22) has no translation section
+39: block 27 (verses 65-65) has no translation section
+39: block 32 (verses 71-71) has no translation section
+40: verses 11-12 touch 2 blocks and could not be split; left out
+40: verses 47-48 touch 2 blocks and could not be split; left out
+40: block 4 (verses 11-11) has no translation section
+40: block 5 (verses 12-12) has no translation section
+40: block 14 (verses 46-46) has no translation section
+40: block 15 (verses 47-47) has no translation section
+40: block 16 (verses 48-48) has no translation section
+41: verses 1-9 touch 7 blocks and could not be split; left out
+41: block 0 (verses 1-2) has no translation section
+41: block 1 (verses 3-3) has no translation section
+41: block 2 (verses 4-5) has no translation section
+41: block 3 (verses 6-6) has no translation section
+41: block 4 (verses 7-7) has no translation section
+41: block 5 (verses 8-8) has no translation section
+41: block 6 (verses 9-9) has no translation section
+41: block 18 (verses 26-26) has no translation section
+42: verses 21-25 touch 4 blocks and could not be split; left out
+42: verses 39-40 touch 2 blocks and could not be split; left out
+42: block 14 (verses 21-21) has no translation section
+42: block 15 (verses 22-23) has no translation section
+42: block 16 (verses 24-24) has no translation section
+42: block 21 (verses 37-37) has no translation section
+42: block 23 (verses 39-39) has no translation section
+42: block 24 (verses 40-40) has no translation section
+43: verses 38-43 touch 3 blocks and could not be split; left out
+43: block 21 (verses 38-39) has no translation section
+43: block 22 (verses 40-41) has no translation section
+43: block 23 (verses 43-43) has no translation section
+43: block 43 (verses 86-86) has no translation section
+44: verses 10-13 touch 3 blocks and could not be split; left out
+44: verses 41-46 touch 4 blocks and could not be split; left out
+44: verses 47-59 touch 3 blocks and could not be split; left out
+44: block 3 (verses 10-10) has no translation section
+44: block 4 (verses 11-12) has no translation section
+44: block 5 (verses 13-13) has no translation section
+44: block 6 (verses 14-14) has no translation section
+44: block 11 (verses 24-24) has no translation section
+44: block 16 (verses 41-41) has no translation section
+44: block 17 (verses 42-42) has no translation section
+44: block 18 (verses 43-44) has no translation section
+44: block 19 (verses 45-46) has no translation section
+44: block 20 (verses 47-47) has no translation section
+44: block 21 (verses 49-49) has no translation section
+44: block 22 (verses 51-59) has no translation section
+45: verses 5-5 touch no ar.qummi block; left out
+46: verses 21-28 touch 7 blocks and could not be split; left out
+46: block 10 (verses 21-21) has no translation section
+46: block 11 (verses 22-22) has no translation section
+46: block 12 (verses 24-24) has no translation section
+46: block 13 (verses 25-25) has no translation section
+46: block 14 (verses 26-26) has no translation section
+46: block 15 (verses 27-27) has no translation section
+46: block 16 (verses 28-28) has no translation section
+48: verses 4-9 touch 3 blocks and could not be split; left out
+48: verses 10-19 touch 6 blocks and could not be split; left out
+48: block 2 (verses 4-4) has no translation section
+48: block 3 (verses 5-8) has no translation section
+48: block 4 (verses 9-9) has no translation section
+48: block 5 (verses 10-10) has no translation section
+48: block 6 (verses 11-12) has no translation section
+48: block 7 (verses 15-15) has no translation section
+48: block 8 (verses 16-16) has no translation section
+48: block 9 (verses 17-17) has no translation section
+48: block 10 (verses 18-18) has no translation section
+49: verses 1-5 touch 3 blocks and could not be split; left out
+49: block 0 (verses 1-1) has no translation section
+49: block 1 (verses 2-4) has no translation section
+49: block 2 (verses 5-5) has no translation section
+50: verses 1-7 touch 4 blocks and could not be split; left out
+50: block 0 (verses 1-1) has no translation section
+50: block 1 (verses 2-3) has no translation section
+50: block 2 (verses 5-5) has no translation section
+50: block 3 (verses 6-7) has no translation section
+50: block 20 (verses 40-40) has no translation section
+51: verses 8-14 touch 6 blocks and could not be split; left out
+51: verses 47-47 touch no ar.qummi block; left out
+51: verses 50-50 touch no ar.qummi block; left out
+51: verses 52-55 touch 3 blocks and could not be split; left out
+51: block 3 (verses 8-8) has no translation section
+51: block 4 (verses 9-9) has no translation section
+51: block 5 (verses 10-10) has no translation section
+51: block 6 (verses 11-11) has no translation section
+51: block 7 (verses 12-12) has no translation section
+51: block 9 (verses 14-14) has no translation section
+51: block 18 (verses 52-53) has no translation section
+51: block 19 (verses 54-54) has no translation section
+51: block 20 (verses 55-55) has no translation section
+52: verses 9-12 touch no ar.qummi block; left out
+52: verses 25-27 touch 3 blocks and could not be split; left out
+52: verses 30-34 touch 4 blocks and could not be split; left out
+52: verses 47-49 touch 3 blocks and could not be split; left out
+52: block 8 (verses 25-25) has no translation section
+52: block 9 (verses 26-26) has no translation section
+52: block 10 (verses 27-27) has no translation section
+52: block 11 (verses 30-30) has no translation section
+52: block 12 (verses 31-32) has no translation section
+52: block 13 (verses 33-33) has no translation section
+52: block 14 (verses 34-34) has no translation section
+52: block 17 (verses 47-47) has no translation section
+52: block 18 (verses 48-48) has no translation section
+52: block 19 (verses 49-49) has no translation section
+fa: surah heading «تفسير سورۀ انشقاق» / intro «85 - سورۀ بروج در مکه نازل شده و دارای 2»: using 85
+53: verses 42-43 touch 2 blocks and could not be split; left out
+53: verses 55-61 touch 5 blocks and could not be split; left out
+53: block 17 (verses 42-42) has no translation section
+53: block 18 (verses 43-43) has no translation section
+53: block 22 (verses 55-55) has no translation section
+53: block 23 (verses 56-56) has no translation section
+53: block 24 (verses 57-57) has no translation section
+53: block 25 (verses 58-58) has no translation section
+53: block 26 (verses 59-59) has no translation section
+54: verses 1-4 touch 3 blocks and could not be split; left out
+54: verses 19-19 touch no ar.qummi block; left out
+54: verses 29-29 touch no ar.qummi block; left out
+54: verses 31-31 touch no ar.qummi block; left out
+54: verses 43-45 touch 2 blocks and could not be split; left out
+54: block 0 (verses 1-1) has no translation section
+54: block 1 (verses 3-3) has no translation section
+54: block 2 (verses 4-4) has no translation section
+54: block 11 (verses 43-43) has no translation section
+55: verses 17-22 touch 4 blocks and could not be split; left out
+55: verses 31-31 touch no ar.qummi block; left out
+55: verses 66-66 touch no ar.qummi block; left out
+55: block 6 (verses 17-17) has no translation section
+55: block 7 (verses 18-18) has no translation section
+55: block 8 (verses 19-20) has no translation section
+55: block 9 (verses 22-22) has no translation section
+55: block 13 (verses 30-30) has no translation section
+56: verses 17-17 touch no ar.qummi block; left out
+56: verses 38-40 touch 2 blocks and could not be split; left out
+56: verses 58-58 touch no ar.qummi block; left out
+56: verses 88-96 touch 4 blocks and could not be split; left out
+56: block 11 (verses 29-29) has no translation section
+56: block 16 (verses 39-39) has no translation section
+56: block 17 (verses 40-40) has no translation section
+56: block 29 (verses 88-89) has no translation section
+56: block 30 (verses 90-90) has no translation section
+56: block 31 (verses 91-91) has no translation section
+56: block 32 (verses 92-96) has no translation section
+57: verses 1-7 touch 3 blocks and could not be split; left out
+57: verses 11-11 touch no ar.qummi block; left out
+57: verses 12-14 touch 3 blocks and could not be split; left out
+57: block 0 (verses 1-1) has no translation section
+57: block 1 (verses 3-3) has no translation section
+57: block 2 (verses 4-7) has no translation section
+57: block 3 (verses 12-12) has no translation section
+57: block 4 (verses 13-13) has no translation section
+57: block 5 (verses 14-14) has no translation section
+58: verses 7-10 touch 3 blocks and could not be split; left out
+58: block 2 (verses 7-7) has no translation section
+58: block 3 (verses 8-9) has no translation section
+58: block 4 (verses 10-10) has no translation section
+63: verses 1-6 touch 3 blocks and could not be split; left out
+63: verses 8-8 touch no ar.qummi block; left out
+63: block 0 (verses 1-1) has no translation section
+63: block 1 (verses 4-4) has no translation section
+63: block 2 (verses 5-5) has no translation section
+69: verses 1-6 touch 2 blocks and could not be split; left out
+69: verses 29-36 touch 3 blocks and could not be split; left out
+69: block 0 (verses 1-3) has no translation section
+69: block 2 (verses 5-6) has no translation section
+69: block 12 (verses 30-31) has no translation section
+69: block 13 (verses 32-32) has no translation section
+69: block 14 (verses 33-34) has no translation section
+70: verses 15-21 touch 3 blocks and could not be split; left out
+70: block 5 (verses 15-15) has no translation section
+70: block 6 (verses 18-18) has no translation section
+70: block 7 (verses 20-20) has no translation section
+70: block 8 (verses 22-22) has no translation section
+71: block 5 (verses 15-15) has no translation section
+72: verses 11-28 touch 13 blocks and could not be split; left out
+72: block 4 (verses 10-10) has no translation section
+72: block 6 (verses 13-13) has no translation section
+72: block 7 (verses 14-14) has no translation section
+72: block 8 (verses 15-15) has no translation section
+72: block 9 (verses 16-16) has no translation section
+72: block 10 (verses 17-17) has no translation section
+72: block 11 (verses 18-18) has no translation section
+72: block 12 (verses 19-19) has no translation section
+72: block 13 (verses 21-21) has no translation section
+72: block 14 (verses 22-22) has no translation section
+72: block 15 (verses 23-24) has no translation section
+72: block 16 (verses 25-25) has no translation section
+72: block 17 (verses 26-27) has no translation section
+72: block 18 (verses 28-28) has no translation section
+74: verses 11-31 touch 5 blocks and could not be split; left out
+74: verses 38-45 touch 4 blocks and could not be split; left out
+74: verses 47-51 touch 3 blocks and could not be split; left out
+74: block 4 (verses 19-20) has no translation section
+74: block 5 (verses 21-22) has no translation section
+74: block 6 (verses 23-26) has no translation section
+74: block 7 (verses 29-31) has no translation section
+74: block 9 (verses 38-39) has no translation section
+74: block 10 (verses 43-43) has no translation section
+74: block 11 (verses 44-44) has no translation section
+74: block 12 (verses 45-46) has no translation section
+74: block 13 (verses 48-48) has no translation section
+74: block 14 (verses 49-49) has no translation section
+74: block 15 (verses 50-51) has no translation section
+75: verses 11-11 touch no ar.qummi block; left out
+77: verses 9-13 touch no ar.qummi block; left out
+77: verses 20-22 touch no ar.qummi block; left out
+77: verses 48-50 touch 2 blocks and could not be split; left out
+77: block 8 (verses 48-48) has no translation section
+77: block 9 (verses 50-50) has no translation section
+78: verses 10-10 touch no ar.qummi block; left out
+78: verses 16-16 touch no ar.qummi block; left out
+78: verses 19-22 touch 2 blocks and could not be split; left out
+78: verses 33-34 touch 2 blocks and could not be split; left out
+78: block 4 (verses 19-19) has no translation section
+78: block 5 (verses 20-20) has no translation section
+78: block 8 (verses 34-34) has no translation section
+79: verses 1-4 touch 2 blocks and could not be split; left out
+79: verses 29-30 touch no ar.qummi block; left out
+79: verses 32-32 touch no ar.qummi block; left out
+79: block 1 (verses 3-3) has no translation section
+79: block 2 (verses 4-4) has no translation section
+80: verses 1-11 touch 5 blocks and could not be split; left out
+80: block 0 (verses 1-2) has no translation section
+80: block 2 (verses 4-4) has no translation section
+80: block 3 (verses 5-6) has no translation section
+80: block 4 (verses 7-7) has no translation section
+80: block 5 (verses 9-10) has no translation section
+84: verses 1-4 touch 2 blocks and could not be split; left out
+84: verses 6-11 touch 3 blocks and could not be split; left out
+84: block 1 (verses 2-2) has no translation section
+84: block 2 (verses 3-4) has no translation section
+84: block 3 (verses 6-6) has no translation section
+84: block 4 (verses 7-7) has no translation section
+84: block 5 (verses 10-10) has no translation section
+87: verses 1-15 touch 7 blocks and could not be split; left out
+87: block 1 (verses 2-3) has no translation section
+87: block 2 (verses 5-5) has no translation section
+87: block 3 (verses 7-7) has no translation section
+87: block 4 (verses 8-10) has no translation section
+87: block 5 (verses 11-12) has no translation section
+87: block 6 (verses 13-13) has no translation section
+87: block 7 (verses 14-14) has no translation section
+88: verses 1-11 touch 5 blocks and could not be split; left out
+88: verses 13-17 touch 4 blocks and could not be split; left out
+88: block 0 (verses 1-5) has no translation section
+88: block 1 (verses 6-6) has no translation section
+88: block 2 (verses 7-7) has no translation section
+88: block 3 (verses 8-9) has no translation section
+88: block 4 (verses 10-11) has no translation section
+88: block 5 (verses 13-13) has no translation section
+88: block 7 (verses 15-15) has no translation section
+88: block 8 (verses 16-16) has no translation section
+88: block 9 (verses 17-17) has no translation section
+89: verses 1-10 touch 4 blocks and could not be split; left out
+89: block 1 (verses 3-3) has no translation section
+89: block 2 (verses 6-8) has no translation section
+89: block 3 (verses 9-9) has no translation section
+89: block 4 (verses 10-10) has no translation section
+90: verses 1-20 touch 14 blocks and could not be split; left out
+90: block 1 (verses 2-2) has no translation section
+90: block 2 (verses 3-3) has no translation section
+90: block 3 (verses 4-4) has no translation section
+90: block 4 (verses 5-5) has no translation section
+90: block 5 (verses 6-6) has no translation section
+90: block 6 (verses 8-8) has no translation section
+90: block 7 (verses 9-9) has no translation section
+90: block 8 (verses 10-10) has no translation section
+90: block 9 (verses 11-12) has no translation section
+90: block 10 (verses 13-13) has no translation section
+90: block 11 (verses 15-15) has no translation section
+90: block 12 (verses 16-16) has no translation section
+90: block 13 (verses 17-17) has no translation section
+90: block 14 (verses 19-19) has no translation section
+92: verses 5-21 touch 4 blocks and could not be split; left out
+92: block 1 (verses 5-10) has no translation section
+92: block 3 (verses 14-16) has no translation section
+92: block 4 (verses 19-19) has no translation section
+92: block 5 (verses 20-21) has no translation section
+93: verses 1-11 touch 6 blocks and could not be split; left out
+93: block 0 (verses 1-5) has no translation section
+93: block 1 (verses 6-6) has no translation section
+93: block 2 (verses 7-7) has no translation section
+93: block 3 (verses 8-8) has no translation section
+93: block 4 (verses 9-9) has no translation section
+93: block 6 (verses 11-11) has no translation section
+94: verses 1-8 touch 5 blocks and could not be split; left out
+94: block 0 (verses 1-1) has no translation section
+94: block 2 (verses 4-4) has no translation section
+94: block 3 (verses 6-6) has no translation section
+94: block 4 (verses 7-7) has no translation section
+94: block 5 (verses 8-8) has no translation section
+96: verses 9-19 touch 5 blocks and could not be split; left out
+96: block 3 (verses 9-10) has no translation section
+96: block 4 (verses 13-14) has no translation section
+96: block 5 (verses 15-15) has no translation section
+96: block 6 (verses 17-18) has no translation section
+96: block 7 (verses 19-19) has no translation section
+97: verses 1-5 touch 4 blocks and could not be split; left out
+97: block 0 (verses 1-1) has no translation section
+97: block 1 (verses 2-2) has no translation section
+97: block 2 (verses 3-3) has no translation section
+97: block 3 (verses 4-5) has no translation section
+101: verses 1-11 touch 5 blocks and could not be split; left out
+101: block 0 (verses 1-3) has no translation section
+101: block 1 (verses 4-5) has no translation section
+101: block 3 (verses 7-8) has no translation section
+101: block 4 (verses 9-9) has no translation section
+101: block 5 (verses 10-10) has no translation section
+107: verses 1-7 touch 4 blocks and could not be split; left out
+107: block 0 (verses 1-1) has no translation section
+107: block 2 (verses 3-3) has no translation section
+107: block 3 (verses 4-5) has no translation section
+107: block 4 (verses 7-7) has no translation section
+111: verses 1-5 touch 3 blocks and could not be split; left out
+111: block 1 (verses 2-3) has no translation section
+111: block 2 (verses 4-4) has no translation section
+111: block 3 (verses 5-5) has no translation section
+114: verses 1-6 touch 2 blocks and could not be split; left out
+114: block 1 (verses 2-4) has no translation section
+114: block 2 (verses 6-6) has no translation section

@@ -1,0 +1,24 @@
+# Explicit blacklist approved by the owner 2026-12-14 (docs/review/wrong_rows_RELOCATE.md).
+# A pairing is dropped only if source, id, surah and both text hashes match exactly; the content check is unchanged.
+# 2026-12-15: Persian hashes of 7113 (was f9d304eb84ae7e53) and 10332 (was ccde00b69b1ca675) updated: the glued-heading tail cut (docs/review/heading_fix/) shortened the same wrong rows; pairing and reason unchanged.
+# 2026-12-15: of the 84 rows held back after the glued-heading cut, all were read by hand; 70 were right and are no longer listed, 14 stay listed with the reason (docs/review/heading_fix/held_back.tsv).
+source	id	surah	arabic_sha256_16	persian_sha256_16	reason
+burhan	91	2	d7f4c111b396dd7d	6fc6e867a9566e8a	translation belongs to 90
+burhan	5158	11	40c84de089f9ba1f	f5cb0ff33a2fcd92	translation = 5158 + 5159 merged
+burhan	7113	21	43c4ca71620e13fd	3fa79c05e2eaa278	translation belongs to 7079 + 7080
+burhan	8647	33	b6c02792ef57de10	b37a4bbce69bd653	translation belongs to 8682
+burhan	10332	54	cbc8e527a8cf5b8b	e5c217f08fc57351	translation belongs to 10338
+burhan	224	2	e1b2793cf02c206e	f666353093a40cd9	wrong or not verifiable, read by hand 2026-12-15: footnote text inside the translation (docs/review/heading_fix/)
+burhan	2948	5	2611f943f16c1f4f	f0faae4f1f6acad0	wrong or not verifiable, read by hand 2026-12-15: Persian covers only part of the Arabic (docs/review/heading_fix/)
+burhan	3308	6	d8a1aeeb4729ab58	6098d1a726dbc9c8	wrong or not verifiable, read by hand 2026-12-15: Arabic data cut at «قول الله:», Persian nearly 3x longer (docs/review/heading_fix/)
+burhan	7148	22	d1a383bb8179b859	a92f409f7b89064c	wrong or not verifiable, read by hand 2026-12-15: Arabic data cut at «في قوله تعالى:», Persian longer, not verifiable (docs/review/heading_fix/)
+burhan	7709	25	71c8cb471996fb9f	7e2ca532b6b9940a	wrong or not verifiable, read by hand 2026-12-15: Arabic data has no body (docs/review/heading_fix/)
+burhan	8166	28	e902a8b2a43e723d	316eb8d7ea0174cb	wrong or not verifiable, read by hand 2026-12-15: different narration (chain starts Ibn Babawayh, Arabic al-Daylami) (docs/review/heading_fix/)
+burhan	8555	33	1c113d6d65d4bf74	9f8cc829bd4d6101	wrong or not verifiable, read by hand 2026-12-15: Persian has a long part not in the Arabic (docs/review/heading_fix/)
+burhan	8804	35	8f97b156a7cd6d57	2dc4ea844a30898a	wrong or not verifiable, read by hand 2026-12-15: Arabic data has no body (docs/review/heading_fix/)
+burhan	9711	43	8c2ed21b37c2d514	59a24cabfc6a259d	wrong or not verifiable, read by hand 2026-12-15: Arabic data has no body (docs/review/heading_fix/)
+burhan	10408	55	90cc6a1b0eee5f5a	d03c829d41e4efdb	wrong or not verifiable, read by hand 2026-12-15: different narration (other chain and body) (docs/review/heading_fix/)
+burhan	10459	56	a36f64938df8e053	b2d7dfe1845e6810	wrong or not verifiable, read by hand 2026-12-15: Arabic data cut at «قال:», Persian 2.4x longer (docs/review/heading_fix/)
+burhan	10793	62	459cb9ea041c2c85	0faf0c0904badcad	wrong or not verifiable, read by hand 2026-12-15: different narration (Persian is about al-Quddus) (docs/review/heading_fix/)
+burhan	10918	65	6e57230833aea746	05b77e65c0f49b40	wrong or not verifiable, read by hand 2026-12-15: Arabic data cut at «كما قال الله:», Persian adds the verse (docs/review/heading_fix/)
+burhan	11317	75	e69ac8a60b1187da	4e99e9caf8ce5c2b	wrong or not verifiable, read by hand 2026-12-15: Arabic data cut at the verse, Persian adds it (docs/review/heading_fix/)

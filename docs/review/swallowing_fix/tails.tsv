@@ -1,0 +1,8 @@
+swallowing_row	tail_narration_id	strict_check	decision	mechanism	note
+1530	1531	pass	added	review_whitelist.tsv (its V2 JSON row, rejected by the content check, has exactly this text)	end «… تا آخر حدیث» = «إلى آخر الحديث»
+1530	1532	pass	added	review_whitelist.tsv (same)	end = «وَأَنْفُسَنَا علي بن أبي طالب»
+1530	1533	pass	rejected by hand	-	Persian adds a closing sentence «آن گاه دست برداشتند و رفتند» that the Arabic does not have (cf. 10332)
+7936	7937	pass	added	manual_pairs.json (no JSON row; the V2 item text verbatim)	start and end agree
+2501, 6613	2502, 6614	fail / no single narration	not added	-	strict check does not accept the tail item for exactly one untranslated narration
+2848, 4767, 6483, 6643, 6652, 6687, 6720, 6940, 6944, 6974, 7837, 8289	next	-	already in DB	-	the following narration already has its own row
+4485, 6616	-	-	dropped	-	footnote line «n) n- …», not a narration

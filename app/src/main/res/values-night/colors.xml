@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- لاجوردی شب (برابر DarkTafsirColors.paper) تا هنگام باز شدن اپ فلش روشن نباشد. -->
+    <color name="paper">#FF0C1327</color>
+</resources>
