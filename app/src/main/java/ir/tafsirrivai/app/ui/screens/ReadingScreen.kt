@@ -243,6 +243,7 @@ fun ReadingScreen(surah: QuranDb.SurahInfo, onBack: () -> Unit, initialAyah: Int
                         playing = a.number == playingAyah,
                         onLongPress = { sheetAyahId = a.id },
                         translation = if (showTranslation) a.translation else null,
+                        tanzil = ir.tafsirrivai.app.TanzilNotes.of(surah.id, a.number),
                     )
                     if (a.pageEnd) PageEndMark(a.page)
                 }
@@ -344,6 +345,7 @@ private fun AyahItemRow(
     onLongPress: () -> Unit,
     translation: String? = null,
     playing: Boolean = false,
+    tanzil: String? = null,
 ) {
     val c = TafsirTheme.colors
     val haptic = LocalHapticFeedback.current
@@ -392,6 +394,24 @@ private fun AyahItemRow(
                     color = c.inkSoft,
                     modifier = Modifier.fillMaxWidth().padding(top = 2.dp, bottom = 4.dp),
                 )
+            }
+            if (!tanzil.isNullOrBlank()) {
+                // قرائت «علی التنزیل»: جدا از متن مصحف، با برچسب شنگرفی.
+                Column(
+                    Modifier
+                        .fillMaxWidth()
+                        .padding(top = 6.dp, bottom = 4.dp)
+                        .border(1.dp, c.vermilion.copy(alpha = 0.5f), RoundedCornerShape(8.dp))
+                        .padding(horizontal = 10.dp, vertical = 8.dp),
+                ) {
+                    Text(ir.tafsirrivai.app.TanzilNotes.LABEL, style = TafsirTheme.type.sectionLabel, color = c.vermilion)
+                    Text(
+                        tanzil,
+                        style = TafsirTheme.type.ayah.copy(fontSize = TafsirTheme.type.ayah.fontSize * 0.85f),
+                        color = c.ink,
+                        modifier = Modifier.fillMaxWidth().padding(top = 2.dp),
+                    )
+                }
             }
         }
     }
